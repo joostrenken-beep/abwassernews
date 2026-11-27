@@ -1,0 +1,110 @@
+name: Nachrichten abrufen und veröffentlichen
+
+on:
+  # Täglich 6:00 Uhr Europe/Berlin. GitHub-Cron läuft in UTC, daher zwei Zeiten:
+  #   04:00 UTC = 06:00 MESZ (Sommerzeit), 05:00 UTC = 06:00 MEZ (Winterzeit).
+  # Der Schritt "Zeitzone prüfen" lässt jeweils nur den passenden Lauf weiterlaufen.
+  schedule:
+    - cron: '0 4 * * *'
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+    inputs:
+      zusammenfassung:
+        description: 'KI-Zusammenfassung (Phase 2): an/aus/leer = Einstellung aus settings.json'
+        required: false
+        default: ''
+  # Bei Änderungen an Oberfläche oder Konfiguration neu veröffentlichen (ohne neuen Abruf).
+  push:
+    branches: [main, master]
+    paths:
+      - 'index.html'
+      - 'style.css'
+      - 'app.js'
+      - 'config/**'
+      - 'scripts/**'
+      - '.github/workflows/news.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  abrufen:
+    runs-on: ubuntu-latest
+    outputs:
+      weiter: ${{ steps.zeit.outputs.weiter }}
+    steps:
+      - name: Zeitzone prüfen
+        id: zeit
+        run: |
+          weiter=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            offset=$(TZ=Europe/Berlin date +%z)   # +0100 (MEZ) oder +0200 (MESZ)
+            cron="${{ github.event.schedule }}"
+            if [ "$offset" = "+0200" ] && [ "$cron" != "0 4 * * *" ]; then weiter=false; fi
+            if [ "$offset" = "+0100" ] && [ "$cron" != "0 5 * * *" ]; then weiter=false; fi
+            echo "Berlin-Offset $offset, Cron '$cron' → weiter=$weiter"
+          fi
+          echo "weiter=$weiter" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.zeit.outputs.weiter == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.zeit.outputs.weiter == 'true'
+        with:
+          node-version: '22'
+
+      - name: Quellen abrufen
+        if: steps.zeit.outputs.weiter == 'true' && github.event_name != 'push'
+        env:
+          ZUSAMMENFASSUNG: ${{ github.event.inputs.zusammenfassung }}
+          SUMMARY_API_KEY: ${{ secrets.SUMMARY_API_KEY }}
+        run: node scripts/fetch-news.mjs
+
+      - name: news.json committen
+        if: steps.zeit.outputs.weiter == 'true' && github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json data/detail-cache.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Nachrichten aktualisiert: $(TZ=Europe/Berlin date '+%d.%m.%Y %H:%M')"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - name: Seite zusammenstellen
+        if: steps.zeit.outputs.weiter == 'true'
+        run: |
+          mkdir -p _site/data
+          cp index.html style.css app.js _site/
+          cp data/news.json _site/data/
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+        if: steps.zeit.outputs.weiter == 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.zeit.outputs.weiter == 'true'
+        with:
+          path: _site
+
+  veroeffentlichen:
+    needs: abrufen
+    if: needs.abrufen.outputs.weiter == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Auf GitHub Pages veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4
