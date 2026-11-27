@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Abwasser-Recht aktuell</title>
+  <meta name="description" content="Neuigkeiten zu DWA-/DIN-Regelwerk, EU-, Bundes- und niedersächsischem Wasser- und Abwasserrecht.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0b5c8e" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a1a26" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3C16 3 6 14.5 6 20.5a10 10 0 0 0 20 0C26 14.5 16 3 16 3z' fill='%230b78b8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#liste">Zu den Meldungen springen</a>
+
+  <header class="kopf">
+    <div class="kopf-inner">
+      <h1 class="titel">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3C16 3 6 14.5 6 20.5a10 10 0 0 0 20 0C26 14.5 16 3 16 3z"/></svg>
+        Abwasser-Recht <span>aktuell</span>
+      </h1>
+      <p class="stand" id="stand">Lade Meldungen …</p>
+    </div>
+    <div class="warnung" id="warnung" hidden>
+      <details>
+        <summary id="warnung-text"></summary>
+        <ul id="warnung-liste"></ul>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section class="filter" aria-label="Filter">
+      <div class="suche">
+        <label for="suche" class="visually-hidden">Suche in Titel und Auszug</label>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
+        <input type="search" id="suche" placeholder="Suchen, z. B. Klärschlamm" autocomplete="off" enterkeyhint="search">
+      </div>
+
+      <div class="chips" role="group" aria-label="Ebene (Mehrfachauswahl)" id="ebenen"></div>
+
+      <div class="reihe">
+        <div class="feld">
+          <label for="quelle">Quelle</label>
+          <select id="quelle"><option value="">Alle Quellen</option></select>
+        </div>
+        <fieldset class="zeitraum">
+          <legend>Zeitraum</legend>
+          <div class="segment">
+            <input type="radio" name="zeitraum" id="z7" value="7"><label for="z7">7 Tage</label>
+            <input type="radio" name="zeitraum" id="z30" value="30"><label for="z30">30 Tage</label>
+            <input type="radio" name="zeitraum" id="z365" value="365" checked><label for="z365">12 Monate</label>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="ergebnis">
+        <p id="anzahl" role="status" aria-live="polite"></p>
+        <button type="button" class="link-button" id="zuruecksetzen" hidden>Filter zurücksetzen</button>
+      </div>
+    </section>
+
+    <section id="liste" class="liste" aria-label="Meldungen" tabindex="-1"></section>
+  </main>
+
+  <footer class="fuss">
+    <details>
+      <summary>Quellen und Status des letzten Abrufs</summary>
+      <div class="tabelle-wrap">
+        <table>
+          <thead><tr><th scope="col">Quelle</th><th scope="col">Ebene</th><th scope="col">Status</th><th scope="col">Treffer</th></tr></thead>
+          <tbody id="quellen-tabelle"></tbody>
+        </table>
+      </div>
+    </details>
+    <p>Automatisch gesammelt aus öffentlichen Feeds und Webseiten. Maßgeblich ist immer die verlinkte Originalquelle.</p>
+  </footer>
+
+  <template id="karte">
+    <article class="karte">
+      <div class="karte-kopf">
+        <span class="badge"></span>
+        <span class="meta"><span class="quelle"></span> · <time></time></span>
+      </div>
+      <h2><a target="_blank" rel="noopener noreferrer"></a></h2>
+      <p class="text"></p>
+    </article>
+  </template>
+</body>
+</html>

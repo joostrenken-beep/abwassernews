@@ -1,0 +1,151 @@
+{
+  "ebenen": {
+    "1": "DWA-/DIN-Regelwerk",
+    "2": "EU-Recht",
+    "3": "Bundesrecht",
+    "4": "Landesrecht Niedersachsen"
+  },
+  "quellen": [
+    {
+      "name": "DWA Regelwerk-News",
+      "url": "https://de.dwa.de/de/regelwerk-news.html",
+      "typ": "html",
+      "ebene": 1,
+      "aktiv": true,
+      "filtern": false,
+      "html": { "block": "class=\"ce_rsce_image_text" },
+      "hinweis": "Kein RSS-Feed vorhanden; einfacher HTML-Parser (Contao-Blöcke mit <time datetime>)."
+    },
+    {
+      "name": "DWA Presseinformationen",
+      "url": "https://de.dwa.de/de/presseinformationen.html",
+      "typ": "html",
+      "ebene": 1,
+      "aktiv": true,
+      "filtern": true,
+      "html": { "block": "class=\"ce_rsce_image_text" },
+      "hinweis": "Kein RSS-Feed vorhanden; gleicher Seitenaufbau wie Regelwerk-News."
+    },
+    {
+      "name": "DIN Normenausschuss Wasserwesen (NAW)",
+      "url": "https://www.din.de/de/mitwirken/normenausschuesse/naw/69152!w3l-search-rss.xml",
+      "typ": "rss",
+      "ebene": 1,
+      "aktiv": true,
+      "filtern": false,
+      "datumAusDetailseite": { "muster": "Ausgabe\\s+(\\d{4}-\\d{2}(?:-\\d{2})?)" },
+      "hinweis": "Feed enthält kein Datum – das Ausgabedatum wird einmalig von der Detailseite der Norm gelesen (Normen mit Ausgabe vor mehr als 12 Monaten entfallen). Liegt die Ausgabe in der Zukunft, gilt das Abrufdatum."
+    },
+    {
+      "name": "EUR-Lex: Rechtsakte Amtsblatt L",
+      "url": "https://eur-lex.europa.eu/DE/display-feed.rss?rssId=165",
+      "typ": "rss",
+      "ebene": 2,
+      "aktiv": true,
+      "filtern": true,
+      "titelEntfernen": "^CELEX:\\S+:\\s*",
+      "hinweis": "Alle Rechtsakte der Reihe L (ca. 100 pro Woche) – Stichwortfilter nötig."
+    },
+    {
+      "name": "EU-Kommission GD Umwelt",
+      "url": "https://environment.ec.europa.eu/node/92/rss_en",
+      "typ": "rss",
+      "ebene": 2,
+      "aktiv": true,
+      "filtern": true,
+      "hinweis": "Englischsprachig – englische Stichworte in keywords.json."
+    },
+    {
+      "name": "Bundesgesetzblatt Teil I",
+      "url": "https://www.recht.bund.de/rss/feeds/rss_bgbl-1.xml?nn=211452",
+      "typ": "rss",
+      "ebene": 3,
+      "aktiv": true,
+      "filtern": true,
+      "auszugFelder": ["meta:fundstelle", "meta:typ", "meta:sachgebiet"],
+      "zusatzStichworte": ["Wasserwirtschaft"],
+      "hinweis": "Offizieller Verkündungsfeed (recht.bund.de). Zusatzstichwort „Wasserwirtschaft“ greift auf das Sachgebiet im Feed."
+    },
+    {
+      "name": "Gesetze im Internet – Aktualitätendienst",
+      "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
+      "typ": "rss",
+      "ebene": 3,
+      "aktiv": false,
+      "filtern": true,
+      "hinweis": "Deaktiviert: doppelt zum Bundesgesetzblatt, und alle Einträge tragen das Erstellungsdatum des Feeds statt des Verkündungsdatums."
+    },
+    {
+      "name": "BMUKN (Bundesumweltministerium)",
+      "url": "https://www.bundesumweltministerium.de/umwelt.rss",
+      "typ": "rss",
+      "ebene": 3,
+      "aktiv": true,
+      "filtern": true,
+      "hinweis": "Feed „Alle Themenbereiche“; einen eigenen Wasser-Feed gibt es nicht."
+    },
+    {
+      "name": "Umweltbundesamt Pressemitteilungen",
+      "url": "https://www.umweltbundesamt.de/presse",
+      "typ": "html",
+      "ebene": 3,
+      "aktiv": true,
+      "filtern": true,
+      "html": { "block": "<article" },
+      "hinweis": "Kein RSS-Feed gefunden; einfacher HTML-Parser (<article> mit <time datetime>)."
+    },
+    {
+      "name": "Bundesrat Drucksachen",
+      "url": "https://www.bundesrat.de/SiteGlobals/Functions/RSSFeed/RSSGenerator_PBPrintout.xml",
+      "typ": "rss",
+      "ebene": 3,
+      "aktiv": true,
+      "filtern": true,
+      "titelEntfernen": "\\s*\\|\\s*\\d{1,2}\\.\\s+\\S+\\s+\\d{4}\\s*$"
+    },
+    {
+      "name": "Bundestag – heute im bundestag (hib)",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/hib.rss",
+      "typ": "rss",
+      "ebene": 3,
+      "aktiv": true,
+      "filtern": true,
+      "hinweis": "Nur die letzten 15 Meldungen im Feed – täglicher Abruf nötig."
+    },
+    {
+      "name": "Bundestag – Ausschuss Umwelt",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/umwelt.rss",
+      "typ": "rss",
+      "ebene": 3,
+      "aktiv": false,
+      "filtern": true,
+      "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
+    },
+    {
+      "name": "Umweltministerium Niedersachsen",
+      "url": "https://www.umwelt.niedersachsen.de/rss.php",
+      "typ": "rss",
+      "ebene": 4,
+      "aktiv": true,
+      "filtern": true
+    },
+    {
+      "name": "NLWKN",
+      "url": "https://www.nlwkn.niedersachsen.de/rss.php",
+      "typ": "rss",
+      "ebene": 4,
+      "aktiv": true,
+      "filtern": true,
+      "hinweis": "Enthält viele Stellenanzeigen – werden über Ausschluss-Stichworte entfernt."
+    },
+    {
+      "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
+      "url": "https://voris.wolterskluwer-online.de/",
+      "typ": "html",
+      "ebene": 4,
+      "aktiv": false,
+      "filtern": true,
+      "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "aufbewahrungMonate": 12,
+  "auszugMaxZeichen": 300,
+  "timeoutSekunden": 30,
+  "userAgent": "Mozilla/5.0 (compatible; AbwasserRechtAktuell/1.0; Nachrichtensammler)",
+  "zusammenfassung": {
+    "_hinweis": "Phase 2 – KI-Kurzzusammenfassung. Erst aktivieren, wenn ein Anbieter in scripts/lib/summarize.mjs umgesetzt ist. Der API-Key kommt aus der Umgebungsvariable (GitHub Secret), nie aus dieser Datei.",
+    "aktiv": false,
+    "anbieter": "anthropic",
+    "modell": "",
+    "maxProLauf": 25,
+    "apiKeyUmgebungsvariable": "SUMMARY_API_KEY",
+    "prompt": "Fasse die folgende Meldung für die Abteilungsleitung Entwässerung eines kommunalen Betriebs in Niedersachsen in 2 bis 3 sachlichen Sätzen auf Deutsch zusammen. Nenne, was sich ändert und ab wann, falls angegeben. Keine Wertungen, keine Einleitung."
+  }
+}
