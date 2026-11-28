@@ -101,7 +101,7 @@ async function main() {
       const id = hashId(e.link);
       if (neuGefunden.has(id)) continue;
       const vorher = alt.get(id);
-      let datum = parseDate(e.datumRoh);
+      let datum = q.datumIgnorieren ? null : parseDate(e.datumRoh);
       let datumGeschaetzt = false;
       if (!datum) {
         datum = vorher ? new Date(vorher.datum) : jetzt;
@@ -110,7 +110,10 @@ async function main() {
       // Zukunftsdaten (Termine, Norm-Ausgaben) nicht oben festkleben lassen – und nicht täglich „mitwandern“
       if (datum > jetzt) datum = vorher ? new Date(vorher.datum) : jetzt;
       if (datum < grenze) continue;
-      const titel = titelRe ? e.titel.replace(titelRe, '').trim() : e.titel;
+      // titelAusText: Feed mit Nummer als Titel und eigentlichem Titel im Text (z. B. "BGBl. 2026 I Nr. 358")
+      const rohTitel = q.titelAusText && e.text ? e.text : e.titel;
+      const rohText = q.titelAusText && e.text ? e.titel : e.text;
+      const titel = titelRe ? rohTitel.replace(titelRe, '').trim() : rohTitel;
       const m = {
         id,
         titel,
@@ -118,7 +121,7 @@ async function main() {
         quelle: q.name,
         ebene: q.ebene,
         datum: datum.toISOString(),
-        auszug: truncate(e.text && e.text !== titel ? e.text : '', maxAuszug) || null,
+        auszug: truncate(rohText && rohText !== titel ? rohText : '', maxAuszug) || null,
         zusammenfassung: vorher?.zusammenfassung ?? null,
         erfasst: vorher?.erfasst ?? jetzt.toISOString()
       };
@@ -131,19 +134,23 @@ async function main() {
   }
 
   // Bestand übernehmen: alles, was in diesem Lauf nicht (erneut) gefunden wurde, bleibt erhalten.
+  // Die Ebene kommt immer aus der aktuellen sources.json – so wirken Änderungen dort auch auf alte Meldungen.
+  const ebeneVon = new Map(sources.quellen.map(q => [q.name, q.ebene]));
   const alle = new Map(neuGefunden);
-  for (const [id, m] of alt) if (!alle.has(id)) alle.set(id, m);
+  for (const [id, m] of alt) if (!alle.has(id)) alle.set(id, { ...m, ebene: ebeneVon.get(m.quelle) ?? m.ebene });
 
-  // Aufräumen: zu alt raus, quellenübergreifende Dubletten (gleicher Titel, gleicher Tag) raus.
+  // Aufräumen: zu alt raus, quellenübergreifende Dubletten (gleicher Titel aus verschiedenen Quellen) raus.
+  // Behalten wird die Meldung der Quelle, die in sources.json weiter oben steht.
   const reihenfolge = new Map(sources.quellen.map((q, i) => [q.name, i]));
-  const gesehen = new Set();
+  const gesehen = new Map(); // normierter Titel → Quelle
   let meldungen = [...alle.values()]
     .filter(m => new Date(m.datum) >= grenze)
     .sort((a, b) => (reihenfolge.get(a.quelle) ?? 99) - (reihenfolge.get(b.quelle) ?? 99))
     .filter(m => {
-      const k = normTitle(m.titel) + '|' + m.datum.slice(0, 10);
-      if (gesehen.has(k)) return false;
-      gesehen.add(k); return true;
+      const k = normTitle(m.titel);
+      const quelleVorher = gesehen.get(k);
+      if (quelleVorher && quelleVorher !== m.quelle) return false;
+      gesehen.set(k, m.quelle); return true;
     })
     .sort((a, b) => b.datum.localeCompare(a.datum));
 

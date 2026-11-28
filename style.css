@@ -18,10 +18,11 @@
   --warn-rand: #f0d58a;
 
   /* Ebenen-Badges: Hintergrund / Text (Kontrast ≥ 4.5:1) */
-  --e1-bg: #d7f0f2; --e1-fg: #05555c;   /* DWA/DIN – Petrol */
-  --e2-bg: #dfe5fb; --e2-fg: #1f3a93;   /* EU – Blau */
-  --e3-bg: #f6ebcf; --e3-fg: #6b4a00;   /* Bund – Gold */
-  --e4-bg: #f9dfdf; --e4-fg: #8a1c1c;   /* Niedersachsen – Rot */
+  --e1-bg: #d7f0f2; --e1-fg: #05555c;   /* DWA – Petrol */
+  --e2-bg: #ece3f7; --e2-fg: #5b2a86;   /* DIN – Violett */
+  --e3-bg: #dfe5fb; --e3-fg: #1f3a93;   /* EU – Blau */
+  --e4-bg: #f6ebcf; --e4-fg: #6b4a00;   /* Bund – Gold */
+  --e5-bg: #f9dfdf; --e5-fg: #8a1c1c;   /* Niedersachsen – Rot */
 
   --radius: 14px;
   color-scheme: light dark;
@@ -44,9 +45,10 @@
     --warn-text: #ffe1a1;
     --warn-rand: #6a5418;
     --e1-bg: #0e3b40; --e1-fg: #9fe7ee;
-    --e2-bg: #1b2a5c; --e2-fg: #c3d0ff;
-    --e3-bg: #43350f; --e3-fg: #f5d98c;
-    --e4-bg: #4a1c1f; --e4-fg: #ffc2c2;
+    --e2-bg: #33204a; --e2-fg: #ddc6f5;
+    --e3-bg: #1b2a5c; --e3-fg: #c3d0ff;
+    --e4-bg: #43350f; --e4-fg: #f5d98c;
+    --e5-bg: #4a1c1f; --e5-fg: #ffc2c2;
   }
 }
 
@@ -141,6 +143,10 @@ main { max-width: 760px; margin: 0 auto; padding: 12px 16px 24px; }
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
   }
   .filter { gap: 10px; }
+  /* fünf Ebenen-Chips in einer Zeile */
+  .chips { gap: 6px; }
+  .chip { padding: 7px 10px; gap: 6px; }
+  .chip::before { width: 8px; height: 8px; }
 }
 .feld label, .zeitraum legend { font-size: .8125rem; font-weight: 600; color: var(--text-2); }
 select {
@@ -211,10 +217,12 @@ select {
 .e2 { --b-bg: var(--e2-bg); --b-fg: var(--e2-fg); --chip-bg: var(--e2-bg); --chip-fg: var(--e2-fg); }
 .e3 { --b-bg: var(--e3-bg); --b-fg: var(--e3-fg); --chip-bg: var(--e3-bg); --chip-fg: var(--e3-fg); }
 .e4 { --b-bg: var(--e4-bg); --b-fg: var(--e4-fg); --chip-bg: var(--e4-bg); --chip-fg: var(--e4-fg); }
+.e5 { --b-bg: var(--e5-bg); --b-fg: var(--e5-fg); --chip-bg: var(--e5-bg); --chip-fg: var(--e5-fg); }
 .karte.e1 { border-left: 4px solid var(--e1-fg); }
 .karte.e2 { border-left: 4px solid var(--e2-fg); }
 .karte.e3 { border-left: 4px solid var(--e3-fg); }
 .karte.e4 { border-left: 4px solid var(--e4-fg); }
+.karte.e5 { border-left: 4px solid var(--e5-fg); }
 
 .leer {
   text-align: center; color: var(--text-2); padding: 40px 16px;

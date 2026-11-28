@@ -4,9 +4,9 @@
 
 (() => {
   const $ = sel => document.querySelector(sel);
-  const EBENEN_STD = { 1: 'DWA-/DIN-Regelwerk', 2: 'EU-Recht', 3: 'Bundesrecht', 4: 'Landesrecht Niedersachsen' };
-  const EBENEN_KURZ = { 1: 'DWA/DIN', 2: 'EU', 3: 'Bund', 4: 'Niedersachsen' };
-  const CHIP_KURZ = { 1: 'DWA/DIN', 2: 'EU', 3: 'Bund', 4: 'Nds.' }; // passt mobil in eine Zeile
+  const EBENEN_STD = { 1: 'DWA-Regelwerk', 2: 'DIN-Normen', 3: 'EU-Recht', 4: 'Bundesrecht', 5: 'Landesrecht Niedersachsen' };
+  const EBENEN_KURZ = { 1: 'DWA', 2: 'DIN', 3: 'EU', 4: 'Bund', 5: 'Niedersachsen' };
+  const CHIP_KURZ = { 1: 'DWA', 2: 'DIN', 3: 'EU', 4: 'Bund', 5: 'Nds.' }; // passt mobil in eine Zeile
 
   const state = { ebenen: new Set(), quelle: '', tage: 365, suche: '' };
   let daten = { meldungen: [], sourceStatus: [], ebenen: EBENEN_STD };
@@ -22,7 +22,7 @@
   // ---------- URL-Hash <-> Filterzustand (Filter lassen sich als Link teilen) ----------
   function ausHash() {
     const p = new URLSearchParams(location.hash.slice(1));
-    state.ebenen = new Set((p.get('ebene') || '').split(',').filter(x => /^[1-4]$/.test(x)).map(Number));
+    state.ebenen = new Set((p.get('ebene') || '').split(',').filter(x => /^[1-5]$/.test(x)).map(Number));
     state.quelle = p.get('quelle') || '';
     state.tage = [7, 30, 365].includes(+p.get('tage')) ? +p.get('tage') : 365;
     state.suche = p.get('q') || '';
