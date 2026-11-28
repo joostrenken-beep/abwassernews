@@ -112,6 +112,7 @@
       const tdS = document.createElement('td');
       if (!s.aktiv) { tdS.textContent = 'deaktiviert'; tdS.className = 'aus'; tdS.title = s.hinweis || ''; }
       else if (s.ok) { tdS.textContent = 'OK'; tdS.className = 'ok'; }
+      else if (s.ok === null) { tdS.textContent = 'nicht benötigt'; tdS.className = 'aus'; tdS.title = [s.hinweis, s.fehler].filter(Boolean).join(' – '); }
       else { tdS.textContent = 'Fehler'; tdS.className = 'fehl'; tdS.title = s.fehler || ''; }
       const tdT = document.createElement('td');
       tdT.textContent = s.aktiv ? `${s.relevant} von ${s.gefunden}` : '–';

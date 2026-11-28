@@ -133,6 +133,19 @@ async function main() {
     console.log(`  ${s.ok ? '✓' : '!'}  ${q.name}: ${s.gefunden} gefunden, ${s.relevant} relevant, ${s.neu} neu (${ms} ms)${s.fehler ? ' – ' + s.fehler : ''}`);
   }
 
+  // Ersatzquellen (ersatzFuer): Fällt die Ersatzquelle aus, während die Hauptquelle funktioniert,
+  // ist das kein Problem – dann nicht als Fehler werten (keine Warnung in der Oberfläche).
+  for (const s of status) {
+    const q = quellen.find(x => x.name === s.name);
+    if (!q?.ersatzFuer || s.ok !== false) continue;
+    const haupt = status.find(x => x.name === q.ersatzFuer);
+    if (haupt?.ok) {
+      s.ok = null;
+      s.hinweis = `Ersatzquelle nicht erreichbar – nicht benötigt, weil „${q.ersatzFuer}“ funktioniert hat.`;
+      console.log(`  (i) ${s.name}: Fehler ignoriert, Hauptquelle „${q.ersatzFuer}“ war erreichbar`);
+    }
+  }
+
   // Bestand übernehmen: alles, was in diesem Lauf nicht (erneut) gefunden wurde, bleibt erhalten.
   // Die Ebene kommt immer aus der aktuellen sources.json – so wirken Änderungen dort auch auf alte Meldungen.
   const ebeneVon = new Map(sources.quellen.map(q => [q.name, q.ebene]));

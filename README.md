@@ -180,6 +180,7 @@ Trage in `config/sources.json` unter `quellen` ein neues Objekt ein:
 | `html.block` | Nur bei `typ: html`: Text, mit dem jeder Listeneintrag im Seitenquelltext beginnt, z. B. `"<article"`. Je Block nimmt der Parser die erste Überschrift mit Link als Titel, `<time datetime>` oder TT.MM.JJJJ als Datum und den ersten Absatz als Auszug. |
 | `titelEntfernen` | Regulärer Ausdruck, der aus dem Titel entfernt wird, z. B. das Präfix `CELEX:…:` |
 | `titelAusText` | `true`: Der Feed-Text wird zum Titel, der Feed-Titel zum Auszug (für Feeds, die als Titel nur eine Nummer liefern) |
+| `ersatzFuer` | Name der Hauptquelle, die diese Quelle ersetzt. Fällt die Ersatzquelle aus, während die Hauptquelle funktioniert, erscheint keine Warnung („nicht benötigt“). |
 | `datumIgnorieren` | `true`: Feed-Datum verwerfen und das Datum des ersten Abrufs verwenden |
 | `auszugFelder` | Feed-Felder als Auszug, wenn `description` leer ist |
 | `zusatzStichworte` | Zusätzliche Einschluss-Stichworte nur für diese Quelle |
