@@ -13,7 +13,9 @@
       "ebene": 1,
       "aktiv": true,
       "filtern": false,
-      "html": { "block": "class=\"ce_rsce_image_text" },
+      "html": {
+        "block": "class=\"ce_rsce_image_text"
+      },
       "hinweis": "Kein RSS-Feed vorhanden; einfacher HTML-Parser (Contao-Blöcke mit <time datetime>)."
     },
     {
@@ -23,7 +25,9 @@
       "ebene": 1,
       "aktiv": true,
       "filtern": true,
-      "html": { "block": "class=\"ce_rsce_image_text" },
+      "html": {
+        "block": "class=\"ce_rsce_image_text"
+      },
       "hinweis": "Kein RSS-Feed vorhanden; gleicher Seitenaufbau wie Regelwerk-News."
     },
     {
@@ -33,7 +37,9 @@
       "ebene": 1,
       "aktiv": true,
       "filtern": false,
-      "datumAusDetailseite": { "muster": "Ausgabe\\s+(\\d{4}-\\d{2}(?:-\\d{2})?)" },
+      "datumAusDetailseite": {
+        "muster": "Ausgabe\\s+(\\d{4}-\\d{2}(?:-\\d{2})?)"
+      },
       "hinweis": "Feed enthält kein Datum – das Ausgabedatum wird einmalig von der Detailseite der Norm gelesen (Normen mit Ausgabe vor mehr als 12 Monaten entfallen). Liegt die Ausgabe in der Zukunft, gilt das Abrufdatum."
     },
     {
@@ -62,18 +68,27 @@
       "ebene": 3,
       "aktiv": true,
       "filtern": true,
-      "auszugFelder": ["meta:fundstelle", "meta:typ", "meta:sachgebiet"],
-      "zusatzStichworte": ["Wasserwirtschaft"],
-      "hinweis": "Offizieller Verkündungsfeed (recht.bund.de). Zusatzstichwort „Wasserwirtschaft“ greift auf das Sachgebiet im Feed."
+      "auszugFelder": [
+        "meta:fundstelle",
+        "meta:typ",
+        "meta:sachgebiet"
+      ],
+      "zusatzStichworte": [
+        "Wasserwirtschaft"
+      ],
+      "hinweis": "Offizieller Verkündungsfeed (recht.bund.de). Zusatzstichwort „Wasserwirtschaft“ greift auf das Sachgebiet im Feed. Vom GitHub-Runner aus zeitweise nicht erreichbar (Zeitüberschreitung) – dann springt „Gesetze im Internet“ ein."
     },
     {
       "name": "Gesetze im Internet – Aktualitätendienst",
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "typ": "rss",
       "ebene": 3,
-      "aktiv": false,
+      "aktiv": true,
       "filtern": true,
-      "hinweis": "Deaktiviert: doppelt zum Bundesgesetzblatt, und alle Einträge tragen das Erstellungsdatum des Feeds statt des Verkündungsdatums."
+      "hinweis": "Ersatz für das Bundesgesetzblatt, falls recht.bund.de nicht erreichbar ist. Der Feed gibt allen Einträgen das Erstellungsdatum – deshalb gilt das Datum des ersten Abrufs (datumIgnorieren). Doppelte Meldungen zum BGBl werden über den Titel erkannt; die BGBl-Fassung hat Vorrang.",
+      "datumIgnorieren": true,
+      "titelAusText": true,
+      "titelEntfernen": "\\s+vom\\s+\\d{1,2}\\.\\s+\\S+\\s+\\d{4}\\s*$"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
@@ -91,7 +106,9 @@
       "ebene": 3,
       "aktiv": true,
       "filtern": true,
-      "html": { "block": "<article" },
+      "html": {
+        "block": "<article"
+      },
       "hinweis": "Kein RSS-Feed gefunden; einfacher HTML-Parser (<article> mit <time datetime>)."
     },
     {

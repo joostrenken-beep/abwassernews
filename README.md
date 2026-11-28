@@ -91,7 +91,7 @@ Voraussetzung ist Node.js ab Version 22. In Umgebungen mit HTTP-Proxy muss zusä
 
 **Duplikate:**
 - Die `id` ist ein Hash aus der URL. Dieselbe Meldung wird also nie doppelt gespeichert.
-- Meldungen mit gleichem Titel am gleichen Tag aus verschiedenen Quellen werden ebenfalls nur einmal behalten, und zwar die der Quelle, die in `sources.json` weiter oben steht.
+- Meldungen mit gleichem Titel aus verschiedenen Quellen werden ebenfalls nur einmal behalten, und zwar die der Quelle, die in `sources.json` weiter oben steht.
 
 ### Datenmodell (`data/news.json`)
 
@@ -135,7 +135,8 @@ Alle URLs wurden am 27.11.2026 abgerufen und geprüft.
 | 1 | DIN Normenausschuss Wasserwesen (NAW) | rss | nein | Der Feed hat kein Datum. Das **Ausgabedatum** wird einmalig von der Detailseite gelesen (`datumAusDetailseite`). |
 | 2 | EUR-Lex: Rechtsakte Amtsblatt L (DE) | rss | ja | Etwa 100 Rechtsakte pro Woche, der Filter ist Pflicht |
 | 2 | EU-Kommission GD Umwelt | rss | ja | Auf Englisch, daher englische Stichworte |
-| 3 | Bundesgesetzblatt Teil I (recht.bund.de) | rss | ja | Zusatzstichwort „Wasserwirtschaft“ wirkt auf das Sachgebiet im Feed |
+| 3 | Bundesgesetzblatt Teil I (recht.bund.de) | rss | ja | Zusatzstichwort „Wasserwirtschaft“ wirkt auf das Sachgebiet im Feed. Vom GitHub-Runner aus zeitweise nicht erreichbar (Zeitüberschreitung). |
+| 3 | Gesetze im Internet: Aktualitätendienst | rss | ja | **Ersatz für das BGBl.** Der Feed gibt allen Einträgen das Erstellungsdatum, daher gilt das Datum des ersten Abrufs (`datumIgnorieren`). Der Gesetzestitel steht im Text (`titelAusText`). Doppelte Meldungen zum BGBl werden über den Titel erkannt, die BGBl-Fassung hat Vorrang. Ohne Sachgebiet greifen hier nur Stichworte im Gesetzestitel. |
 | 3 | BMUKN (Bundesumweltministerium) | rss | ja | Feed „Alle Themenbereiche“ |
 | 3 | Umweltbundesamt Pressemitteilungen | html | ja | Kein RSS gefunden |
 | 3 | Bundesrat Drucksachen | rss | ja | Verordnungsentwürfe früh sichtbar (z. B. Änderung AbwV) |
@@ -147,7 +148,6 @@ Alle URLs wurden am 27.11.2026 abgerufen und geprüft.
 
 | Quelle | Grund |
 |---|---|
-| Gesetze im Internet: Aktualitätendienst | Doppelt zum Bundesgesetzblatt. Außerdem tragen alle Einträge das Erstellungsdatum des Feeds statt des Verkündungsdatums. |
 | Bundestag: Ausschuss Umwelt | Überwiegend Mediathek-Videos ohne Datum |
 | VORIS (Niedersächsische Vorschriftendatenbank) | Kein RSS, Inhalte werden dynamisch geladen, ein einfacher Parser ist nicht möglich |
 
@@ -177,6 +177,8 @@ Trage in `config/sources.json` unter `quellen` ein neues Objekt ein:
 | `filtern` | `false` übernimmt alle Einträge, für fachlich eindeutige Feeds wie DWA oder DIN. Ausschluss-Stichworte gelten trotzdem. |
 | `html.block` | Nur bei `typ: html`: Text, mit dem jeder Listeneintrag im Seitenquelltext beginnt, z. B. `"<article"`. Je Block nimmt der Parser die erste Überschrift mit Link als Titel, `<time datetime>` oder TT.MM.JJJJ als Datum und den ersten Absatz als Auszug. |
 | `titelEntfernen` | Regulärer Ausdruck, der aus dem Titel entfernt wird, z. B. das Präfix `CELEX:…:` |
+| `titelAusText` | `true`: Der Feed-Text wird zum Titel, der Feed-Titel zum Auszug (für Feeds, die als Titel nur eine Nummer liefern) |
+| `datumIgnorieren` | `true`: Feed-Datum verwerfen und das Datum des ersten Abrufs verwenden |
 | `auszugFelder` | Feed-Felder als Auszug, wenn `description` leer ist |
 | `zusatzStichworte` | Zusätzliche Einschluss-Stichworte nur für diese Quelle |
 | `datumAusDetailseite` | `{ "muster": "Regex mit einer Gruppe" }` für Feeds ohne Datum |
