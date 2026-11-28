@@ -13,13 +13,15 @@ on:
         description: 'KI-Zusammenfassung (Phase 2): an/aus/leer = Einstellung aus settings.json'
         required: false
         default: ''
-  # Bei Änderungen an Oberfläche oder Konfiguration neu veröffentlichen (ohne neuen Abruf).
+  # Bei Änderungen an Oberfläche, Konfiguration oder Skript: neu abrufen und veröffentlichen.
   push:
     branches: [main, master]
     paths:
       - 'index.html'
       - 'style.css'
       - 'app.js'
+      - 'manifest.webmanifest'
+      - 'icons/**'
       - 'config/**'
       - 'scripts/**'
       - '.github/workflows/news.yml'
@@ -61,14 +63,14 @@ jobs:
           node-version: '22'
 
       - name: Quellen abrufen
-        if: steps.zeit.outputs.weiter == 'true' && github.event_name != 'push'
+        if: steps.zeit.outputs.weiter == 'true'
         env:
           ZUSAMMENFASSUNG: ${{ github.event.inputs.zusammenfassung }}
           SUMMARY_API_KEY: ${{ secrets.SUMMARY_API_KEY }}
         run: node scripts/fetch-news.mjs
 
       - name: news.json committen
-        if: steps.zeit.outputs.weiter == 'true' && github.event_name != 'push'
+        if: steps.zeit.outputs.weiter == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -85,7 +87,8 @@ jobs:
         if: steps.zeit.outputs.weiter == 'true'
         run: |
           mkdir -p _site/data
-          cp index.html style.css app.js _site/
+          cp index.html style.css app.js manifest.webmanifest _site/
+          cp -r icons _site/
           cp data/news.json _site/data/
           touch _site/.nojekyll
 

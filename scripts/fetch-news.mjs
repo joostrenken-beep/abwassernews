@@ -134,8 +134,10 @@ async function main() {
   }
 
   // Bestand übernehmen: alles, was in diesem Lauf nicht (erneut) gefunden wurde, bleibt erhalten.
+  // Die Ebene kommt immer aus der aktuellen sources.json – so wirken Änderungen dort auch auf alte Meldungen.
+  const ebeneVon = new Map(sources.quellen.map(q => [q.name, q.ebene]));
   const alle = new Map(neuGefunden);
-  for (const [id, m] of alt) if (!alle.has(id)) alle.set(id, m);
+  for (const [id, m] of alt) if (!alle.has(id)) alle.set(id, { ...m, ebene: ebeneVon.get(m.quelle) ?? m.ebene });
 
   // Aufräumen: zu alt raus, quellenübergreifende Dubletten (gleicher Titel aus verschiedenen Quellen) raus.
   // Behalten wird die Meldung der Quelle, die in sources.json weiter oben steht.

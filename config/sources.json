@@ -1,9 +1,10 @@
 {
   "ebenen": {
-    "1": "DWA-/DIN-Regelwerk",
-    "2": "EU-Recht",
-    "3": "Bundesrecht",
-    "4": "Landesrecht Niedersachsen"
+    "1": "DWA-Regelwerk",
+    "2": "DIN-Normen",
+    "3": "EU-Recht",
+    "4": "Bundesrecht",
+    "5": "Landesrecht Niedersachsen"
   },
   "quellen": [
     {
@@ -34,7 +35,7 @@
       "name": "DIN Normenausschuss Wasserwesen (NAW)",
       "url": "https://www.din.de/de/mitwirken/normenausschuesse/naw/69152!w3l-search-rss.xml",
       "typ": "rss",
-      "ebene": 1,
+      "ebene": 2,
       "aktiv": true,
       "filtern": false,
       "datumAusDetailseite": {
@@ -46,7 +47,7 @@
       "name": "EUR-Lex: Rechtsakte Amtsblatt L",
       "url": "https://eur-lex.europa.eu/DE/display-feed.rss?rssId=165",
       "typ": "rss",
-      "ebene": 2,
+      "ebene": 3,
       "aktiv": true,
       "filtern": true,
       "titelEntfernen": "^CELEX:\\S+:\\s*",
@@ -56,7 +57,7 @@
       "name": "EU-Kommission GD Umwelt",
       "url": "https://environment.ec.europa.eu/node/92/rss_en",
       "typ": "rss",
-      "ebene": 2,
+      "ebene": 3,
       "aktiv": true,
       "filtern": true,
       "hinweis": "Englischsprachig – englische Stichworte in keywords.json."
@@ -65,7 +66,7 @@
       "name": "Bundesgesetzblatt Teil I",
       "url": "https://www.recht.bund.de/rss/feeds/rss_bgbl-1.xml?nn=211452",
       "typ": "rss",
-      "ebene": 3,
+      "ebene": 4,
       "aktiv": true,
       "filtern": true,
       "auszugFelder": [
@@ -82,7 +83,7 @@
       "name": "Gesetze im Internet – Aktualitätendienst",
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "typ": "rss",
-      "ebene": 3,
+      "ebene": 4,
       "aktiv": true,
       "filtern": true,
       "hinweis": "Ersatz für das Bundesgesetzblatt, falls recht.bund.de nicht erreichbar ist. Der Feed gibt allen Einträgen das Erstellungsdatum – deshalb gilt das Datum des ersten Abrufs (datumIgnorieren). Doppelte Meldungen zum BGBl werden über den Titel erkannt; die BGBl-Fassung hat Vorrang.",
@@ -94,7 +95,7 @@
       "name": "BMUKN (Bundesumweltministerium)",
       "url": "https://www.bundesumweltministerium.de/umwelt.rss",
       "typ": "rss",
-      "ebene": 3,
+      "ebene": 4,
       "aktiv": true,
       "filtern": true,
       "hinweis": "Feed „Alle Themenbereiche“; einen eigenen Wasser-Feed gibt es nicht."
@@ -103,7 +104,7 @@
       "name": "Umweltbundesamt Pressemitteilungen",
       "url": "https://www.umweltbundesamt.de/presse",
       "typ": "html",
-      "ebene": 3,
+      "ebene": 4,
       "aktiv": true,
       "filtern": true,
       "html": {
@@ -115,7 +116,7 @@
       "name": "Bundesrat Drucksachen",
       "url": "https://www.bundesrat.de/SiteGlobals/Functions/RSSFeed/RSSGenerator_PBPrintout.xml",
       "typ": "rss",
-      "ebene": 3,
+      "ebene": 4,
       "aktiv": true,
       "filtern": true,
       "titelEntfernen": "\\s*\\|\\s*\\d{1,2}\\.\\s+\\S+\\s+\\d{4}\\s*$"
@@ -124,7 +125,7 @@
       "name": "Bundestag – heute im bundestag (hib)",
       "url": "https://www.bundestag.de/static/appdata/includes/rss/hib.rss",
       "typ": "rss",
-      "ebene": 3,
+      "ebene": 4,
       "aktiv": true,
       "filtern": true,
       "hinweis": "Nur die letzten 15 Meldungen im Feed – täglicher Abruf nötig."
@@ -133,7 +134,7 @@
       "name": "Bundestag – Ausschuss Umwelt",
       "url": "https://www.bundestag.de/static/appdata/includes/rss/umwelt.rss",
       "typ": "rss",
-      "ebene": 3,
+      "ebene": 4,
       "aktiv": false,
       "filtern": true,
       "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
@@ -142,7 +143,7 @@
       "name": "Umweltministerium Niedersachsen",
       "url": "https://www.umwelt.niedersachsen.de/rss.php",
       "typ": "rss",
-      "ebene": 4,
+      "ebene": 5,
       "aktiv": true,
       "filtern": true
     },
@@ -150,7 +151,7 @@
       "name": "NLWKN",
       "url": "https://www.nlwkn.niedersachsen.de/rss.php",
       "typ": "rss",
-      "ebene": 4,
+      "ebene": 5,
       "aktiv": true,
       "filtern": true,
       "hinweis": "Enthält viele Stellenanzeigen – werden über Ausschluss-Stichworte entfernt."
@@ -159,7 +160,7 @@
       "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
       "url": "https://voris.wolterskluwer-online.de/",
       "typ": "html",
-      "ebene": 4,
+      "ebene": 5,
       "aktiv": false,
       "filtern": true,
       "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."

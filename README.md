@@ -1,6 +1,6 @@
 # Abwasser-Recht aktuell
 
-Nachrichten-Web-App für die Abteilungsleitung Entwässerung (Kläranlage, Kanalbetrieb, Planung) eines kommunalen Betriebs in Niedersachsen. Sie sammelt täglich Neuigkeiten zum **DWA-/DIN-Regelwerk**, zum **EU-Recht**, zum **Bundesrecht** und zum **Landesrecht Niedersachsen** und zeigt sie als mobile Kartenliste an.
+Nachrichten-Web-App für die Abteilungsleitung Entwässerung (Kläranlage, Kanalbetrieb, Planung) eines kommunalen Betriebs in Niedersachsen. Sie sammelt täglich Neuigkeiten zum **DWA-Regelwerk**, zu **DIN-Normen**, zum **EU-Recht**, zum **Bundesrecht** und zum **Landesrecht Niedersachsen** und zeigt sie als mobile Kartenliste an.
 
 - **Statische Seite** auf GitHub Pages: `index.html`, `style.css` und `app.js`, ohne Framework und ohne Build-Schritt.
 - **GitHub Action** jeden Tag um 6:00 Uhr (Europe/Berlin), auch manuell startbar. Sie ruft alle Quellen ab, filtert sie, entfernt Duplikate, schreibt `data/news.json`, committet und veröffentlicht.
@@ -10,6 +10,7 @@ Nachrichten-Web-App für die Abteilungsleitung Entwässerung (Kläranlage, Kanal
 
 ```
 index.html, style.css, app.js     Oberfläche
+manifest.webmanifest, icons/      App-Symbol und Angaben für den Homebildschirm
 config/sources.json               Quellen (name, url, typ, ebene, aktiv, filtern …)
 config/keywords.json              Stichworte für den Relevanzfilter (Einschluss/Ausschluss)
 config/settings.json              Aufbewahrung, Auszuglänge, Timeout, KI-Zusammenfassung (Phase 2)
@@ -57,9 +58,10 @@ Bei Änderungen an Oberfläche, Konfiguration oder Skript (Push auf `main`) wird
 ## Die Oberfläche
 
 - Karten mit **Ebene** (farbiges Badge), **Quelle**, **Datum**, **Titel** und **Auszug**. Liegt eine KI-Zusammenfassung vor, erscheint sie statt des Auszugs mit dem Hinweis „Kurz gefasst“. Ein Tipp auf die Karte öffnet die Originalquelle in einem neuen Tab.
-- **Filter:** Chips für die vier Ebenen (Mehrfachauswahl), Auswahl der Quelle, Zeitraum (7 Tage / 30 Tage / 12 Monate) und eine Volltextsuche über Titel, Auszug und Zusammenfassung. Die Suche findet „Klärschlamm“ auch, wenn du „klarschlamm“ eintippst. Alle Filter wirken sofort und stehen in der Adresse (z. B. `#ebene=1,4&q=starkregen`), sodass du gefilterte Ansichten als Link verschicken kannst.
+- **Filter:** Chips für die fünf Ebenen DWA, DIN, EU, Bund und Nds. (Mehrfachauswahl), Auswahl der Quelle, Zeitraum (7 Tage / 30 Tage / 12 Monate) und eine Volltextsuche über Titel, Auszug und Zusammenfassung. Die Suche findet „Klärschlamm“ auch, wenn du „klarschlamm“ eintippst. Alle Filter wirken sofort und stehen in der Adresse (z. B. `#ebene=1,5&q=starkregen`), sodass du gefilterte Ansichten als Link verschicken kannst.
 - **Kopfzeile:** „Stand: <letzter Abruf>“. Ist beim letzten Lauf eine Quelle fehlgeschlagen, erscheint ein gelber Hinweis. Ein Klick darauf zeigt die Fehlermeldungen.
 - **Fußbereich:** Tabelle aller Quellen mit Status und Trefferzahl.
+- **Auf dem Homebildschirm:** iPhone: in Safari **Teilen → Zum Home-Bildschirm**. Android: in Chrome **⋮ → Zum Startbildschirm hinzufügen** (oder „App installieren“). Die App erscheint dann mit eigenem Symbol (Wassertropfen mit §, Dateien in `icons/`) und öffnet ohne Browserleiste. Ein anderes Bild: `icons/icon.svg` ersetzen bzw. die drei PNGs (512, 192 und 180 Pixel, quadratisch) austauschen.
 - Helles und dunkles Design folgt der Systemeinstellung. Die Seite ist vollständig per Tastatur bedienbar und hat Screenreader-Beschriftungen, einen Sprunglink zu den Meldungen und eine angesagte Trefferzahl.
 
 **Lokal ansehen:** Wegen `fetch()` braucht die Seite einen kleinen Webserver, ein Doppelklick auf `index.html` reicht nicht:
@@ -98,7 +100,7 @@ Voraussetzung ist Node.js ab Version 22. In Umgebungen mit HTTP-Proxy muss zusä
 ```jsonc
 {
   "stand": "2026-11-28T05:00:12.000Z",       // Zeitpunkt des letzten Abrufs
-  "ebenen": { "1": "DWA-/DIN-Regelwerk", … },
+  "ebenen": { "1": "DWA-Regelwerk", "2": "DIN-Normen", … },
   "anzahl": 72,
   "zusammenfassung": { "aktiv": false },      // Ergebnis des Phase-2-Schritts
   "sourceStatus": [
@@ -132,17 +134,17 @@ Alle URLs wurden am 27.11.2026 abgerufen und geprüft.
 |---|---|---|---|---|
 | 1 | DWA Regelwerk-News | html | nein | Kein RSS vorhanden, einfacher HTML-Parser |
 | 1 | DWA Presseinformationen | html | ja | Kein RSS vorhanden |
-| 1 | DIN Normenausschuss Wasserwesen (NAW) | rss | nein | Der Feed hat kein Datum. Das **Ausgabedatum** wird einmalig von der Detailseite gelesen (`datumAusDetailseite`). |
-| 2 | EUR-Lex: Rechtsakte Amtsblatt L (DE) | rss | ja | Etwa 100 Rechtsakte pro Woche, der Filter ist Pflicht |
-| 2 | EU-Kommission GD Umwelt | rss | ja | Auf Englisch, daher englische Stichworte |
-| 3 | Bundesgesetzblatt Teil I (recht.bund.de) | rss | ja | Zusatzstichwort „Wasserwirtschaft“ wirkt auf das Sachgebiet im Feed. Vom GitHub-Runner aus zeitweise nicht erreichbar (Zeitüberschreitung). |
-| 3 | Gesetze im Internet: Aktualitätendienst | rss | ja | **Ersatz für das BGBl.** Der Feed gibt allen Einträgen das Erstellungsdatum, daher gilt das Datum des ersten Abrufs (`datumIgnorieren`). Der Gesetzestitel steht im Text (`titelAusText`). Doppelte Meldungen zum BGBl werden über den Titel erkannt, die BGBl-Fassung hat Vorrang. Ohne Sachgebiet greifen hier nur Stichworte im Gesetzestitel. |
-| 3 | BMUKN (Bundesumweltministerium) | rss | ja | Feed „Alle Themenbereiche“ |
-| 3 | Umweltbundesamt Pressemitteilungen | html | ja | Kein RSS gefunden |
-| 3 | Bundesrat Drucksachen | rss | ja | Verordnungsentwürfe früh sichtbar (z. B. Änderung AbwV) |
-| 3 | Bundestag: heute im bundestag (hib) | rss | ja | Nur die letzten 15 Meldungen im Feed |
-| 4 | Umweltministerium Niedersachsen | rss | ja | |
-| 4 | NLWKN | rss | ja | Stellenanzeigen werden über Ausschluss-Stichworte entfernt |
+| 2 | DIN Normenausschuss Wasserwesen (NAW) | rss | nein | Der Feed hat kein Datum. Das **Ausgabedatum** wird einmalig von der Detailseite gelesen (`datumAusDetailseite`). |
+| 3 | EUR-Lex: Rechtsakte Amtsblatt L (DE) | rss | ja | Etwa 100 Rechtsakte pro Woche, der Filter ist Pflicht |
+| 3 | EU-Kommission GD Umwelt | rss | ja | Auf Englisch, daher englische Stichworte |
+| 4 | Bundesgesetzblatt Teil I (recht.bund.de) | rss | ja | Zusatzstichwort „Wasserwirtschaft“ wirkt auf das Sachgebiet im Feed. Vom GitHub-Runner aus zeitweise nicht erreichbar (Zeitüberschreitung). |
+| 4 | Gesetze im Internet: Aktualitätendienst | rss | ja | **Ersatz für das BGBl.** Der Feed gibt allen Einträgen das Erstellungsdatum, daher gilt das Datum des ersten Abrufs (`datumIgnorieren`). Der Gesetzestitel steht im Text (`titelAusText`). Doppelte Meldungen zum BGBl werden über den Titel erkannt, die BGBl-Fassung hat Vorrang. Ohne Sachgebiet greifen hier nur Stichworte im Gesetzestitel. |
+| 4 | BMUKN (Bundesumweltministerium) | rss | ja | Feed „Alle Themenbereiche“ |
+| 4 | Umweltbundesamt Pressemitteilungen | html | ja | Kein RSS gefunden |
+| 4 | Bundesrat Drucksachen | rss | ja | Verordnungsentwürfe früh sichtbar (z. B. Änderung AbwV) |
+| 4 | Bundestag: heute im bundestag (hib) | rss | ja | Nur die letzten 15 Meldungen im Feed |
+| 5 | Umweltministerium Niedersachsen | rss | ja | |
+| 5 | NLWKN | rss | ja | Stellenanzeigen werden über Ausschluss-Stichworte entfernt |
 
 **Eingetragen, aber `aktiv: false`:**
 
@@ -173,7 +175,7 @@ Trage in `config/sources.json` unter `quellen` ein neues Objekt ein:
 | Feld | Bedeutung |
 |---|---|
 | `typ` | `rss` (auch Atom und RSS 1.0) oder `html` |
-| `ebene` | 1 = DWA/DIN, 2 = EU, 3 = Bund, 4 = Niedersachsen |
+| `ebene` | 1 = DWA, 2 = DIN, 3 = EU, 4 = Bund, 5 = Niedersachsen. Änderungen wirken beim nächsten Lauf auch auf bereits gespeicherte Meldungen. |
 | `filtern` | `false` übernimmt alle Einträge, für fachlich eindeutige Feeds wie DWA oder DIN. Ausschluss-Stichworte gelten trotzdem. |
 | `html.block` | Nur bei `typ: html`: Text, mit dem jeder Listeneintrag im Seitenquelltext beginnt, z. B. `"<article"`. Je Block nimmt der Parser die erste Überschrift mit Link als Titel, `<time datetime>` oder TT.MM.JJJJ als Datum und den ersten Absatz als Auszug. |
 | `titelEntfernen` | Regulärer Ausdruck, der aus dem Titel entfernt wird, z. B. das Präfix `CELEX:…:` |

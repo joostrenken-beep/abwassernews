@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a4f7c"/>
+      <stop offset="1" stop-color="#0a8fb4"/>
+    </linearGradient>
+    <linearGradient id="drop" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d4eefa"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fc4ea" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#5fc4ea" stop-opacity=".15"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <path d="M0 380 C 70 350, 140 350, 210 378 S 350 410, 420 380 S 490 352, 512 360 V512 H0Z" fill="url(#wave1)"/>
+  <path d="M0 420 C 80 395, 150 400, 230 425 S 380 452, 450 425 S 500 405, 512 410 V512 H0Z" fill="#7fd3f0" fill-opacity=".35"/>
+  <path d="M0 458 C 90 440, 170 446, 250 466 S 400 486, 512 460 V512 H0Z" fill="#a9e3f6" fill-opacity=".35"/>
+  <g transform="translate(256 248)">
+    <path d="M0 -150 C 0 -150 -112 -20 -112 52 A 112 112 0 0 0 112 52 C 112 -20 0 -150 0 -150 Z" fill="url(#drop)"/>
+    <path d="M-62 30 C -62 -8 -38 -48 -18 -76" stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none" opacity=".9"/>
+    <text x="4" y="104" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-size="150" font-weight="700" fill="#0b5c8e">§</text>
+  </g>
+</svg>
