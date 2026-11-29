@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-28T13:44:40.962Z",
+  "stand": "2026-11-29T13:51:40.977Z",
   "ebenen": {
     "1": "DWA-Regelwerk",
     "2": "DIN-Normen",
@@ -23,7 +23,7 @@
       "relevant": 10,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "DWA Presseinformationen",
@@ -36,7 +36,7 @@
       "relevant": 7,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "DIN Normenausschuss Wasserwesen (NAW)",
@@ -49,7 +49,7 @@
       "relevant": 45,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "EUR-Lex: Rechtsakte Amtsblatt L",
@@ -62,7 +62,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "EU-Kommission GD Umwelt",
@@ -75,7 +75,7 @@
       "relevant": 2,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "Bundesgesetzblatt Teil I",
@@ -83,12 +83,12 @@
       "url": "https://www.recht.bund.de/rss/feeds/rss_bgbl-1.xml?nn=211452",
       "typ": "rss",
       "aktiv": true,
-      "ok": true,
-      "gefunden": 500,
-      "relevant": 6,
+      "ok": false,
+      "gefunden": 0,
+      "relevant": 0,
       "neu": 0,
-      "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40002 milliseconds",
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "Gesetze im Internet – Aktualitätendienst",
@@ -100,8 +100,8 @@
       "gefunden": 0,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40002 milliseconds",
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40001 milliseconds",
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
@@ -114,7 +114,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "Umweltbundesamt Pressemitteilungen",
@@ -127,7 +127,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "Bundesrat Drucksachen",
@@ -135,12 +135,12 @@
       "url": "https://www.bundesrat.de/SiteGlobals/Functions/RSSFeed/RSSGenerator_PBPrintout.xml",
       "typ": "rss",
       "aktiv": true,
-      "ok": true,
-      "gefunden": 150,
-      "relevant": 1,
+      "ok": false,
+      "gefunden": 0,
+      "relevant": 0,
       "neu": 0,
-      "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading",
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "Bundestag – heute im bundestag (hib)",
@@ -153,7 +153,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "Bundestag – Ausschuss Umwelt",
@@ -166,7 +166,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z",
+      "abgerufen": "2026-11-29T13:51:40.977Z",
       "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
     },
     {
@@ -180,7 +180,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "NLWKN",
@@ -193,7 +193,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z"
+      "abgerufen": "2026-11-29T13:51:40.977Z"
     },
     {
       "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
@@ -206,7 +206,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-28T13:44:40.962Z",
+      "abgerufen": "2026-11-29T13:51:40.977Z",
       "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."
     }
   ],
@@ -619,6 +619,17 @@
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
     {
+      "id": "dbaad885a849481b",
+      "titel": "DIN EN ISO 5667-3",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406377827",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Probenahme - Teil 3: Konservierung und Handhabung von Wasserproben (ISO/DIS 5667-3:2026); Deutsche und Englische Fassung prEN ISO 5667-3:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
       "id": "233aa5fdfd12628a",
       "titel": "DIN EN 1278",
       "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:405630040",
@@ -637,17 +648,6 @@
       "ebene": 2,
       "datum": "2026-11-01T12:00:00.000Z",
       "auszug": "Norm, Elution von Bauprodukten - Perkolationsverfahren zur Untersuchung des Elutionsverhaltens von Injektionsmitteln",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "dbaad885a849481b",
-      "titel": "DIN EN ISO 5667-3",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406377827",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Probenahme - Teil 3: Konservierung und Handhabung von Wasserproben (ISO/DIS 5667-3:2026); Deutsche und Englische Fassung prEN ISO 5667-3:2026",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
