@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-29T13:51:40.977Z",
+  "stand": "2026-11-30T16:19:58.193Z",
   "ebenen": {
     "1": "DWA-Regelwerk",
     "2": "DIN-Normen",
@@ -7,7 +7,7 @@
     "4": "Bundesrecht",
     "5": "Landesrecht Niedersachsen"
   },
-  "anzahl": 73,
+  "anzahl": 74,
   "zusammenfassung": {
     "aktiv": false
   },
@@ -23,7 +23,7 @@
       "relevant": 10,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "DWA Presseinformationen",
@@ -33,10 +33,10 @@
       "aktiv": true,
       "ok": true,
       "gefunden": 12,
-      "relevant": 7,
+      "relevant": 6,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "DIN Normenausschuss Wasserwesen (NAW)",
@@ -49,7 +49,7 @@
       "relevant": 45,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "EUR-Lex: Rechtsakte Amtsblatt L",
@@ -62,7 +62,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "EU-Kommission GD Umwelt",
@@ -73,9 +73,9 @@
       "ok": true,
       "gefunden": 30,
       "relevant": 2,
-      "neu": 0,
+      "neu": 1,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "Bundesgesetzblatt Teil I",
@@ -87,8 +87,8 @@
       "gefunden": 0,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40002 milliseconds",
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading",
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "Gesetze im Internet – Aktualitätendienst",
@@ -100,8 +100,8 @@
       "gefunden": 0,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40001 milliseconds",
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40000 milliseconds",
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
@@ -114,7 +114,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "Umweltbundesamt Pressemitteilungen",
@@ -127,7 +127,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "Bundesrat Drucksachen",
@@ -135,12 +135,12 @@
       "url": "https://www.bundesrat.de/SiteGlobals/Functions/RSSFeed/RSSGenerator_PBPrintout.xml",
       "typ": "rss",
       "aktiv": true,
-      "ok": false,
-      "gefunden": 0,
-      "relevant": 0,
+      "ok": true,
+      "gefunden": 150,
+      "relevant": 1,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading",
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "fehler": null,
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "Bundestag – heute im bundestag (hib)",
@@ -153,7 +153,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "Bundestag – Ausschuss Umwelt",
@@ -166,7 +166,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z",
+      "abgerufen": "2026-11-30T16:19:58.193Z",
       "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
     },
     {
@@ -180,7 +180,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "NLWKN",
@@ -193,7 +193,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z"
+      "abgerufen": "2026-11-30T16:19:58.193Z"
     },
     {
       "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
@@ -206,11 +206,22 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-11-29T13:51:40.977Z",
+      "abgerufen": "2026-11-30T16:19:58.193Z",
       "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."
     }
   ],
   "meldungen": [
+    {
+      "id": "7d14223a005472c7",
+      "titel": "Commission seeks views on urban wastewater EPR exemptions",
+      "link": "https://environment.ec.europa.eu/news/commission-seeks-views-urban-wastewater-epr-exemptions-2026-11-30_en",
+      "quelle": "EU-Kommission GD Umwelt",
+      "ebene": 3,
+      "datum": "2026-11-29T23:00:00.000Z",
+      "auszug": "The evidence gathered on extended producer responsibility (EPR) exceptions will shape an implementing decision that sets out who qualifies.",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-30T16:19:58.193Z"
+    },
     {
       "id": "f28327fea289f1d0",
       "titel": "DIN EN 12666-1",
