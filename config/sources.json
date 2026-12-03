@@ -86,10 +86,11 @@
       "ebene": 4,
       "aktiv": true,
       "filtern": true,
-      "hinweis": "Ersatz für das Bundesgesetzblatt, falls recht.bund.de nicht erreichbar ist. Der Feed gibt allen Einträgen das Erstellungsdatum – deshalb gilt das Datum des ersten Abrufs (datumIgnorieren). Doppelte Meldungen zum BGBl werden über den Titel erkannt; die BGBl-Fassung hat Vorrang.",
+      "hinweis": "Ersatz für das Bundesgesetzblatt, falls recht.bund.de nicht erreichbar ist (ersatzFuer). Fällt sie selbst aus, während das BGBl funktioniert, gibt es keine Warnung. Der Feed gibt allen Einträgen das Erstellungsdatum – deshalb gilt das Datum des ersten Abrufs (datumIgnorieren). Doppelte Meldungen zum BGBl werden über den Titel erkannt; die BGBl-Fassung hat Vorrang.",
       "datumIgnorieren": true,
       "titelAusText": true,
-      "titelEntfernen": "\\s+vom\\s+\\d{1,2}\\.\\s+\\S+\\s+\\d{4}\\s*$"
+      "titelEntfernen": "\\s+vom\\s+\\d{1,2}\\.\\s+\\S+\\s+\\d{4}\\s*$",
+      "ersatzFuer": "Bundesgesetzblatt Teil I"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
