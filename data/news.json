@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-03T04:26:11.129Z",
+  "stand": "2026-12-04T05:38:35.553Z",
   "ebenen": {
     "1": "DWA-Regelwerk",
     "2": "DIN-Normen",
@@ -7,7 +7,7 @@
     "4": "Bundesrecht",
     "5": "Landesrecht Niedersachsen"
   },
-  "anzahl": 78,
+  "anzahl": 79,
   "zusammenfassung": {
     "aktiv": false
   },
@@ -23,7 +23,7 @@
       "relevant": 10,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "DWA Presseinformationen",
@@ -34,9 +34,9 @@
       "ok": true,
       "gefunden": 12,
       "relevant": 5,
-      "neu": 0,
+      "neu": 1,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "DIN Normenausschuss Wasserwesen (NAW)",
@@ -49,7 +49,7 @@
       "relevant": 45,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "EUR-Lex: Rechtsakte Amtsblatt L",
@@ -62,7 +62,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "EU-Kommission GD Umwelt",
@@ -75,7 +75,7 @@
       "relevant": 2,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "Bundesgesetzblatt Teil I",
@@ -83,12 +83,12 @@
       "url": "https://www.recht.bund.de/rss/feeds/rss_bgbl-1.xml?nn=211452",
       "typ": "rss",
       "aktiv": true,
-      "ok": true,
-      "gefunden": 500,
-      "relevant": 6,
+      "ok": false,
+      "gefunden": 0,
+      "relevant": 0,
       "neu": 0,
-      "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40002 milliseconds",
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "Gesetze im Internet – Aktualitätendienst",
@@ -100,8 +100,8 @@
       "gefunden": 0,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40001 milliseconds",
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40000 milliseconds",
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
@@ -114,7 +114,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "Umweltbundesamt Pressemitteilungen",
@@ -127,7 +127,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "Bundesrat Drucksachen",
@@ -140,7 +140,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "Bundestag – heute im bundestag (hib)",
@@ -153,7 +153,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "Bundestag – Ausschuss Umwelt",
@@ -166,7 +166,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z",
+      "abgerufen": "2026-12-04T05:38:35.553Z",
       "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
     },
     {
@@ -180,7 +180,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "NLWKN",
@@ -193,7 +193,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z"
+      "abgerufen": "2026-12-04T05:38:35.553Z"
     },
     {
       "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
@@ -206,7 +206,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-03T04:26:11.129Z",
+      "abgerufen": "2026-12-04T05:38:35.553Z",
       "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."
     }
   ],
@@ -388,17 +388,6 @@
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
     {
-      "id": "13fb268b7ee19b40",
-      "titel": "DIN EN ISO 5667-15",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:403938176",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Wasserbeschaffenheit - Probenahme - Teil 15: Konservierung und Handhabung von Schlamm-, Sediment- und Schwebstoffproben (ISO 5667-15:2026); Deutsche Fassung EN ISO 5667-15:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
       "id": "7f762d48e2b254a6",
       "titel": "DIN EN 12255-16",
       "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:336527920",
@@ -406,6 +395,17 @@
       "ebene": 2,
       "datum": "2026-12-01T12:00:00.000Z",
       "auszug": "Norm, Kläranlagen - Teil 16: Abwasserfiltration; Deutsche Fassung EN 12255-16:2021",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "13fb268b7ee19b40",
+      "titel": "DIN EN ISO 5667-15",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:403938176",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Wasserbeschaffenheit - Probenahme - Teil 15: Konservierung und Handhabung von Schlamm-, Sediment- und Schwebstoffproben (ISO 5667-15:2026); Deutsche Fassung EN ISO 5667-15:2026",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
@@ -597,17 +597,6 @@
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
     {
-      "id": "4d48967ddf200ef0",
-      "titel": "DIN 1986-100",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:406370783",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm, Entwässerungsanlagen für Gebäude und Grundstücke - Teil 100: Bestimmungen in Verbindung mit DIN EN 752 und DIN EN 12056",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
       "id": "dbaad885a849481b",
       "titel": "DIN EN ISO 5667-3",
       "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406377827",
@@ -714,6 +703,17 @@
       "ebene": 2,
       "datum": "2026-11-01T12:00:00.000Z",
       "auszug": "Norm, Produkte zur Aufbereitung von Wasser für den menschlichen Gebrauch - Ozon; Deutsche Fassung EN 1278:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "4d48967ddf200ef0",
+      "titel": "DIN 1986-100",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:406370783",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm, Entwässerungsanlagen für Gebäude und Grundstücke - Teil 100: Bestimmungen in Verbindung mit DIN EN 752 und DIN EN 12056",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
@@ -980,6 +980,17 @@
       "auszug": "Die DWA fordert zum Extremwetterkongress in Hamburg, Klimaanpassung als Gemeinschaftsaufgabe im Grundgesetz zu verankern, Städte konsequent nach dem Schwammstadt-Prinzip umzubauen und den Landschaftswasserhaushalt zu stärken.",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "e0ea7b4c7ea51fdf",
+      "titel": "DWA-Mitglieder bestätigen Prof. Uli Paetzel als DWA-Präsidenten",
+      "link": "https://de.dwa.de/de/presseinformationen-volltext/dwa-mitglieder-bestaetigen-prof-uli-paetzel-als-dwa-praesidenten.html",
+      "quelle": "DWA Presseinformationen",
+      "ebene": 1,
+      "datum": "2026-09-14T12:00:00.000Z",
+      "auszug": "Die DWA hat Prof. Dr. Uli Paetzel für eine dritte Amtszeit zum Präsidenten gewählt.",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-04T05:38:35.553Z"
     },
     {
       "id": "d048faf33797a2b4",
