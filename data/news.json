@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-04T05:38:35.553Z",
+  "stand": "2026-12-05T13:53:31.649Z",
   "ebenen": {
     "1": "DWA-Regelwerk",
     "2": "DIN-Normen",
@@ -23,7 +23,7 @@
       "relevant": 10,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "DWA Presseinformationen",
@@ -34,9 +34,9 @@
       "ok": true,
       "gefunden": 12,
       "relevant": 5,
-      "neu": 1,
+      "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "DIN Normenausschuss Wasserwesen (NAW)",
@@ -49,7 +49,7 @@
       "relevant": 45,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "EUR-Lex: Rechtsakte Amtsblatt L",
@@ -62,7 +62,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "EU-Kommission GD Umwelt",
@@ -75,7 +75,7 @@
       "relevant": 2,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "Bundesgesetzblatt Teil I",
@@ -87,8 +87,8 @@
       "gefunden": 0,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40002 milliseconds",
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading",
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "Gesetze im Internet – Aktualitätendienst",
@@ -100,8 +100,8 @@
       "gefunden": 0,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40000 milliseconds",
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40001 milliseconds",
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
@@ -114,7 +114,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "Umweltbundesamt Pressemitteilungen",
@@ -127,7 +127,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "Bundesrat Drucksachen",
@@ -140,7 +140,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "Bundestag – heute im bundestag (hib)",
@@ -153,7 +153,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "Bundestag – Ausschuss Umwelt",
@@ -166,7 +166,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z",
+      "abgerufen": "2026-12-05T13:53:31.649Z",
       "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
     },
     {
@@ -180,7 +180,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "NLWKN",
@@ -193,7 +193,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z"
+      "abgerufen": "2026-12-05T13:53:31.649Z"
     },
     {
       "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
@@ -206,7 +206,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-04T05:38:35.553Z",
+      "abgerufen": "2026-12-05T13:53:31.649Z",
       "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."
     }
   ],
