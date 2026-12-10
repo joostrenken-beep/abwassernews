@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09T18:32:59.277Z",
+  "stand": "2026-12-10T20:23:46.417Z",
   "ebenen": {
     "1": "DWA-Regelwerk",
     "2": "DIN-Normen",
@@ -7,7 +7,7 @@
     "4": "Bundesrecht",
     "5": "Landesrecht Niedersachsen"
   },
-  "anzahl": 83,
+  "anzahl": 85,
   "zusammenfassung": {
     "aktiv": false
   },
@@ -21,9 +21,9 @@
       "ok": true,
       "gefunden": 10,
       "relevant": 10,
-      "neu": 1,
+      "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "DWA Presseinformationen",
@@ -33,10 +33,10 @@
       "aktiv": true,
       "ok": true,
       "gefunden": 12,
-      "relevant": 5,
-      "neu": 0,
+      "relevant": 6,
+      "neu": 2,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "DIN Normenausschuss Wasserwesen (NAW)",
@@ -49,7 +49,7 @@
       "relevant": 45,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "EUR-Lex: Rechtsakte Amtsblatt L",
@@ -62,7 +62,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "EU-Kommission GD Umwelt",
@@ -75,7 +75,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "Bundesgesetzblatt Teil I",
@@ -88,7 +88,7 @@
       "relevant": 6,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "Gesetze im Internet – Aktualitätendienst",
@@ -100,8 +100,8 @@
       "gefunden": 0,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40000 milliseconds",
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40002 milliseconds",
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
@@ -114,7 +114,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "Umweltbundesamt Pressemitteilungen",
@@ -127,7 +127,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "Bundesrat Drucksachen",
@@ -140,7 +140,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "Bundestag – heute im bundestag (hib)",
@@ -153,7 +153,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "Bundestag – Ausschuss Umwelt",
@@ -166,7 +166,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z",
+      "abgerufen": "2026-12-10T20:23:46.417Z",
       "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
     },
     {
@@ -180,7 +180,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "NLWKN",
@@ -193,7 +193,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z"
+      "abgerufen": "2026-12-10T20:23:46.417Z"
     },
     {
       "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
@@ -206,21 +206,21 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-09T18:32:59.277Z",
+      "abgerufen": "2026-12-10T20:23:46.417Z",
       "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."
     }
   ],
   "meldungen": [
     {
-      "id": "b3ceb2def4a1443d",
-      "titel": "DIN 1988-100",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:407108918",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-07T16:27:42.564Z",
-      "auszug": "Norm, Technische Regeln für Trinkwasserinstallationen - Teil 100: Schutz des Trinkwassers, Erhaltung der Trinkwassergüte",
+      "id": "6da7d269fc91fff4",
+      "titel": "Arbeitsschutz in der Abwasserwirtschaft: DWA bündelt Schulungen in neuer Kursreihe",
+      "link": "https://de.dwa.de/de/presseinformationen-volltext/arbeitsschutz-in-der-abwasserwirtschaft-dwa-buendelt-schulungen-in-neuer-kursreihe.html",
+      "quelle": "DWA Presseinformationen",
+      "ebene": 1,
+      "datum": "2026-12-10T08:00:00.000Z",
+      "auszug": "Beschäftigte in der Abwasserwirtschaft sind vielfältigen Gefährdungen ausgesetzt. Wirksamer Arbeits- und Gesundheitsschutz erfordert fachliches Wissen, klare Verantwortlichkeiten und einen sicheren Umgang mit betrieblichen Risiken.",
       "zusammenfassung": null,
-      "erfasst": "2026-12-07T16:27:42.564Z"
+      "erfasst": "2026-12-10T20:23:46.417Z"
     },
     {
       "id": "f2fa0a6b98ea8a36",
@@ -234,158 +234,15 @@
       "erfasst": "2026-12-07T16:27:42.564Z"
     },
     {
-      "id": "e06b286b4894eb50",
-      "titel": "DIN EN 12255-12",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:377765752",
+      "id": "b3ceb2def4a1443d",
+      "titel": "DIN 1988-100",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:407108918",
       "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
       "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 12: Steuerung und Automatisierung; Deutsche Fassung EN 12255-12:2024",
+      "datum": "2026-12-07T16:27:42.564Z",
+      "auszug": "Norm, Technische Regeln für Trinkwasserinstallationen - Teil 100: Schutz des Trinkwassers, Erhaltung der Trinkwassergüte",
       "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "d45165f817ca2ceb",
-      "titel": "DIN EN 12255-8",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:379506207",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 8: Schlammbehandlung und -lagerung; Deutsche Fassung EN 12255-8:2024",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "7f762d48e2b254a6",
-      "titel": "DIN EN 12255-16",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:336527920",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 16: Abwasserfiltration; Deutsche Fassung EN 12255-16:2021",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "fb9b347d4cb1e33b",
-      "titel": "DIN EN 12255-14",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:369020648",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 14: Desinfektion; Deutsche Fassung EN 12255-14:2023",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "a30d87575433802c",
-      "titel": "DIN EN 12255-6",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:369187756",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 6: Belebungsverfahren; Deutsche Fassung EN 12255-6:2023",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "05f317ca7c55c15f",
-      "titel": "DIN EN 12255-13",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:369844485",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 13: Chemische Behandlung - Abwasserbehandlung durch Fällung/Flockung; Deutsche Fassung EN 12255-13:2023",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "2b5d8b94b764be98",
-      "titel": "ISO 18400-206",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:409091039",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Bodenbeschaffenheit - Probenahme - Teil 206: Sammlung, Handhabung und Lagerung von Böden unter aeroben Bedingungen für die Bewertung von mikrobiologischen Prozessen, Biomasse und Diversität im Labor",
-      "zusammenfassung": null,
-      "erfasst": "2026-12-08T16:02:12.777Z"
-    },
-    {
-      "id": "63fc781929da7071",
-      "titel": "DIN EN 12255-11",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:363219162",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 11: Erforderliche allgemeine Angaben; Deutsche Fassung EN 12255-11:2023",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "736b8e508e2a6b93",
-      "titel": "DIN EN 12255-9",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:374094627",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 9: Geruchsminderung, Be- und Entlüftung; Deutsche Fassung EN 12255-9:2023",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "ec12ba885b3a2cd6",
-      "titel": "DIN EN 12255-3",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:376568700",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 3: Abwasservorbehandlung; Deutsche Fassung EN 12255-3:2024",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "3ec8063539695878",
-      "titel": "DIN EN 12255-5",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:378208505",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 5: Abwasserbehandlung in Teichen; Deutsche Fassung EN 12255-5:2024",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "dff19b8f05ce44e2",
-      "titel": "DIN EN 12255-1",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:385405958",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 1: Allgemeine Planungs- und Baugrundsätze; Deutsche Fassung EN 12255-1:2024",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "10c7cd4c863cd257",
-      "titel": "DIN EN 12255-4",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:364271638",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 4: Vorklärung; Deutsche Fassung EN 12255-4:2023",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "1cff3292ffb2344a",
-      "titel": "DIN EN 12255-10",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:364960662",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 10: Sicherheitstechnische Baugrundsätze; Deutsche Fassung EN 12255-10:2023",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
+      "erfasst": "2026-12-07T16:27:42.564Z"
     },
     {
       "id": "39f3070e44e40461",
@@ -399,101 +256,13 @@
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
     {
-      "id": "e876eb23673d3866",
-      "titel": "DIN EN ISO 13196",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:403938099",
+      "id": "7f762d48e2b254a6",
+      "titel": "DIN EN 12255-16",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:336527920",
       "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
       "ebene": 2,
       "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Bodenbeschaffenheit - Screening ausgewählter Elemente in Böden mit handhaltbaren oder tragbaren Röntgenfluoreszenzspektrometern (ISO 13196:2026); Deutsche Fassung EN ISO 13196:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "cadcd6c412bc2712",
-      "titel": "DIN EN 12255-2",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:403556319",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Kläranlagen - Teil 2: Systeme zur Bewirtschaftung von Mischwasserüberläufen; Deutsche Fassung EN 12255-2:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "13fb268b7ee19b40",
-      "titel": "DIN EN ISO 5667-15",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:403938176",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Wasserbeschaffenheit - Probenahme - Teil 15: Konservierung und Handhabung von Schlamm-, Sediment- und Schwebstoffproben (ISO 5667-15:2026); Deutsche Fassung EN ISO 5667-15:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "f513650a6cf90cd9",
-      "titel": "DIN EN ISO 23611-1",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:404268797",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Bodenbeschaffenheit - Probenahme von Wirbellosen im Boden - Teil 1: Handauslese und Extraktion von Regenwürmern (ISO 23611-1:2026); Deutsche Fassung EN ISO 23611-1:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "c83a914041968231",
-      "titel": "DIN EN ISO 23611-6",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:404268831",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm, Bodenbeschaffenheit - Probenahme von Wirbellosen im Boden - Teil 6: Anleitung für die Planung der Probenahme von Wirbellosen im Boden (ISO 23611-6:2026); Deutsche Fassung EN ISO 23611-6:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "a59ef587a81bfd81",
-      "titel": "DIN EN 12901",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:407415988",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Produkte zur Aufbereitung von Wasser für den menschlichen Gebrauch - Anorganische Filterhilfs- und Filtermaterialien - Definitionen; Dreisprachige Fassung prEN 12901:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "f4bd271ca6cecc2e",
-      "titel": "DIN EN ISO 25807",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:407827671",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Anleitung zu Laborverfahren für die mechanische Homogenisierung und DNA-Extraktion von Proben aquatischer Makroinvertebraten (ISO/DIS 25807:2026); Deutsche und Englische Fassung prEN ISO 25807:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "da0317511e6cbb25",
-      "titel": "DIN EN ISO 25806",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:407479057",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Anleitung für Feld- und Laborverfahren für die Konservierung von Proben aquatischer Makroinvertebraten für DNA-basierte Analysen (ISO/DIS 25806:2026); Deutsche und Englische Fassung prEN ISO 25806:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "035b0a3d3a42b944",
-      "titel": "DIN EN ISO 20595",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:407533529",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Bestimmung ausgewählter leichtflüchtiger organischer Verbindungen in Wasser - Verfahren mittels Gaschromatographie und Massenspektrometrie nach statischer Headspacetechnik (HS-GC-MS) (ISO/DIS 20595:2026); Deutsche und Englische Fassung prEN ISO 20595:2026",
+      "auszug": "Norm, Kläranlagen - Teil 16: Abwasserfiltration; Deutsche Fassung EN 12255-16:2021",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
@@ -538,6 +307,248 @@
       "ebene": 2,
       "datum": "2026-12-01T12:00:00.000Z",
       "auszug": "Norm, Kläranlagen - Teil 7: Biofilmreaktoren; Deutsche Fassung EN 12255-7:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "e876eb23673d3866",
+      "titel": "DIN EN ISO 13196",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:403938099",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Bodenbeschaffenheit - Screening ausgewählter Elemente in Böden mit handhaltbaren oder tragbaren Röntgenfluoreszenzspektrometern (ISO 13196:2026); Deutsche Fassung EN ISO 13196:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "cadcd6c412bc2712",
+      "titel": "DIN EN 12255-2",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:403556319",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 2: Systeme zur Bewirtschaftung von Mischwasserüberläufen; Deutsche Fassung EN 12255-2:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "13fb268b7ee19b40",
+      "titel": "DIN EN ISO 5667-15",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:403938176",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Wasserbeschaffenheit - Probenahme - Teil 15: Konservierung und Handhabung von Schlamm-, Sediment- und Schwebstoffproben (ISO 5667-15:2026); Deutsche Fassung EN ISO 5667-15:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "2b5d8b94b764be98",
+      "titel": "ISO 18400-206",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:409091039",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Bodenbeschaffenheit - Probenahme - Teil 206: Sammlung, Handhabung und Lagerung von Böden unter aeroben Bedingungen für die Bewertung von mikrobiologischen Prozessen, Biomasse und Diversität im Labor",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-08T16:02:12.777Z"
+    },
+    {
+      "id": "a59ef587a81bfd81",
+      "titel": "DIN EN 12901",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:407415988",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Produkte zur Aufbereitung von Wasser für den menschlichen Gebrauch - Anorganische Filterhilfs- und Filtermaterialien - Definitionen; Dreisprachige Fassung prEN 12901:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "63fc781929da7071",
+      "titel": "DIN EN 12255-11",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:363219162",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 11: Erforderliche allgemeine Angaben; Deutsche Fassung EN 12255-11:2023",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "dff19b8f05ce44e2",
+      "titel": "DIN EN 12255-1",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:385405958",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 1: Allgemeine Planungs- und Baugrundsätze; Deutsche Fassung EN 12255-1:2024",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "10c7cd4c863cd257",
+      "titel": "DIN EN 12255-4",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:364271638",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 4: Vorklärung; Deutsche Fassung EN 12255-4:2023",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "1cff3292ffb2344a",
+      "titel": "DIN EN 12255-10",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:364960662",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 10: Sicherheitstechnische Baugrundsätze; Deutsche Fassung EN 12255-10:2023",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "3ec8063539695878",
+      "titel": "DIN EN 12255-5",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:378208505",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 5: Abwasserbehandlung in Teichen; Deutsche Fassung EN 12255-5:2024",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "d45165f817ca2ceb",
+      "titel": "DIN EN 12255-8",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:379506207",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 8: Schlammbehandlung und -lagerung; Deutsche Fassung EN 12255-8:2024",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "f513650a6cf90cd9",
+      "titel": "DIN EN ISO 23611-1",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:404268797",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Bodenbeschaffenheit - Probenahme von Wirbellosen im Boden - Teil 1: Handauslese und Extraktion von Regenwürmern (ISO 23611-1:2026); Deutsche Fassung EN ISO 23611-1:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "c83a914041968231",
+      "titel": "DIN EN ISO 23611-6",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:404268831",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Bodenbeschaffenheit - Probenahme von Wirbellosen im Boden - Teil 6: Anleitung für die Planung der Probenahme von Wirbellosen im Boden (ISO 23611-6:2026); Deutsche Fassung EN ISO 23611-6:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "f4bd271ca6cecc2e",
+      "titel": "DIN EN ISO 25807",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:407827671",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Anleitung zu Laborverfahren für die mechanische Homogenisierung und DNA-Extraktion von Proben aquatischer Makroinvertebraten (ISO/DIS 25807:2026); Deutsche und Englische Fassung prEN ISO 25807:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "da0317511e6cbb25",
+      "titel": "DIN EN ISO 25806",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:407479057",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Anleitung für Feld- und Laborverfahren für die Konservierung von Proben aquatischer Makroinvertebraten für DNA-basierte Analysen (ISO/DIS 25806:2026); Deutsche und Englische Fassung prEN ISO 25806:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "035b0a3d3a42b944",
+      "titel": "DIN EN ISO 20595",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:407533529",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Bestimmung ausgewählter leichtflüchtiger organischer Verbindungen in Wasser - Verfahren mittels Gaschromatographie und Massenspektrometrie nach statischer Headspacetechnik (HS-GC-MS) (ISO/DIS 20595:2026); Deutsche und Englische Fassung prEN ISO 20595:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "e06b286b4894eb50",
+      "titel": "DIN EN 12255-12",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:377765752",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 12: Steuerung und Automatisierung; Deutsche Fassung EN 12255-12:2024",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "736b8e508e2a6b93",
+      "titel": "DIN EN 12255-9",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:374094627",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 9: Geruchsminderung, Be- und Entlüftung; Deutsche Fassung EN 12255-9:2023",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "ec12ba885b3a2cd6",
+      "titel": "DIN EN 12255-3",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:376568700",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 3: Abwasservorbehandlung; Deutsche Fassung EN 12255-3:2024",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "fb9b347d4cb1e33b",
+      "titel": "DIN EN 12255-14",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:369020648",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 14: Desinfektion; Deutsche Fassung EN 12255-14:2023",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "a30d87575433802c",
+      "titel": "DIN EN 12255-6",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:369187756",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 6: Belebungsverfahren; Deutsche Fassung EN 12255-6:2023",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "05f317ca7c55c15f",
+      "titel": "DIN EN 12255-13",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:369844485",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-01T12:00:00.000Z",
+      "auszug": "Norm, Kläranlagen - Teil 13: Chemische Behandlung - Abwasserbehandlung durch Fällung/Flockung; Deutsche Fassung EN 12255-13:2023",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
@@ -641,72 +652,6 @@
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
     {
-      "id": "196ee3058e62f5ed",
-      "titel": "DIN EN 12518",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406551717",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Produkte zur Aufbereitung von Wasser für den menschlichen Gebrauch - Weißkalk; Deutsche und Englische Fassung prEN 12518:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "2d91a08cc81fee93",
-      "titel": "DIN 19594-2",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406660928",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Aufsätze 300 × 500 für Straßenabläufe, Klasse C 250 - D 400 - Teil 2: Einzelteile",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "0c090afa3b38a31b",
-      "titel": "DIN 19594-1",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406660901",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Aufsätze 300 × 500 für Straßenabläufe, Klasse C 250 - D 400 - Teil 1: Zusammenstellung",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "cb69702de486e622",
-      "titel": "DIN EN 12902",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406873412",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Produkte zur Aufbereitung von Wasser für den menschlichen Gebrauch - Anorganische Filterhilfs- und Filtermaterialien - Prüfverfahren; Deutsche und Englische Fassung prEN 12902:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "690a912fe2c168fc",
-      "titel": "DIN EN ISO 11300-3",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:400258335",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm, Rohrleitungssysteme für die Sanierung von unterirdischen Entwässerungs-, Kanalisations- und Wasserversorgungsnetzen - Teil 3: Weichmacherfreies Poly(vinylchlorid) (PVC-U) (ISO 11300-3:2026); Deutsche Fassung EN ISO 11300-3:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "233aa5fdfd12628a",
-      "titel": "DIN EN 1278",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:405630040",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm, Produkte zur Aufbereitung von Wasser für den menschlichen Gebrauch - Ozon; Deutsche Fassung EN 1278:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
       "id": "0fdf6b3d4182604e",
       "titel": "DIN EN 18380",
       "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406542070",
@@ -714,39 +659,6 @@
       "ebene": 2,
       "datum": "2026-11-01T12:00:00.000Z",
       "auszug": "Norm-Entwurf, Wasserbehandlungsgeräte in Gebäuden - Geräte mit UV-LED-Strahlereinheiten - Anforderungen an Leistung, Sicherheit und Prüfung; Deutsche und Englische Fassung prEN 18380:2026",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "4d48967ddf200ef0",
-      "titel": "DIN 1986-100",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:406370783",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm, Entwässerungsanlagen für Gebäude und Grundstücke - Teil 100: Bestimmungen in Verbindung mit DIN EN 752 und DIN EN 12056",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "9b2179e7018f2c1e",
-      "titel": "DIN 19631",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:398258030",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm, Elution von Bauprodukten - Perkolationsverfahren zur Untersuchung des Elutionsverhaltens von Injektionsmitteln",
-      "zusammenfassung": null,
-      "erfasst": "2026-11-27T23:08:13.401Z"
-    },
-    {
-      "id": "dbaad885a849481b",
-      "titel": "DIN EN ISO 5667-3",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406377827",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-11-01T12:00:00.000Z",
-      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Probenahme - Teil 3: Konservierung und Handhabung von Wasserproben (ISO/DIS 5667-3:2026); Deutsche und Englische Fassung prEN ISO 5667-3:2026",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
@@ -769,6 +681,28 @@
       "ebene": 2,
       "datum": "2026-11-01T12:00:00.000Z",
       "auszug": "Norm, Wasserbeschaffenheit - Anleitung für die pro-rata Multi-Habitat-Probenahme benthischer Makroinvertebraten in Fließgewässern; Deutsche Fassung EN 16150:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "2d91a08cc81fee93",
+      "titel": "DIN 19594-2",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406660928",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Aufsätze 300 × 500 für Straßenabläufe, Klasse C 250 - D 400 - Teil 2: Einzelteile",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "0c090afa3b38a31b",
+      "titel": "DIN 19594-1",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406660901",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Aufsätze 300 × 500 für Straßenabläufe, Klasse C 250 - D 400 - Teil 1: Zusammenstellung",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
     },
@@ -804,6 +738,83 @@
       "auszug": "Norm, Wasserbeschaffenheit - Gesamt-Beta-Aktivität - Dickschichtverfahren",
       "zusammenfassung": null,
       "erfasst": "2026-12-01T23:17:41.595Z"
+    },
+    {
+      "id": "233aa5fdfd12628a",
+      "titel": "DIN EN 1278",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:405630040",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm, Produkte zur Aufbereitung von Wasser für den menschlichen Gebrauch - Ozon; Deutsche Fassung EN 1278:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "196ee3058e62f5ed",
+      "titel": "DIN EN 12518",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406551717",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Produkte zur Aufbereitung von Wasser für den menschlichen Gebrauch - Weißkalk; Deutsche und Englische Fassung prEN 12518:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "cb69702de486e622",
+      "titel": "DIN EN 12902",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406873412",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Produkte zur Aufbereitung von Wasser für den menschlichen Gebrauch - Anorganische Filterhilfs- und Filtermaterialien - Prüfverfahren; Deutsche und Englische Fassung prEN 12902:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "9b2179e7018f2c1e",
+      "titel": "DIN 19631",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:398258030",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm, Elution von Bauprodukten - Perkolationsverfahren zur Untersuchung des Elutionsverhaltens von Injektionsmitteln",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "690a912fe2c168fc",
+      "titel": "DIN EN ISO 11300-3",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:400258335",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm, Rohrleitungssysteme für die Sanierung von unterirdischen Entwässerungs-, Kanalisations- und Wasserversorgungsnetzen - Teil 3: Weichmacherfreies Poly(vinylchlorid) (PVC-U) (ISO 11300-3:2026); Deutsche Fassung EN ISO 11300-3:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "dbaad885a849481b",
+      "titel": "DIN EN ISO 5667-3",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:406377827",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Probenahme - Teil 3: Konservierung und Handhabung von Wasserproben (ISO/DIS 5667-3:2026); Deutsche und Englische Fassung prEN ISO 5667-3:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "4d48967ddf200ef0",
+      "titel": "DIN 1986-100",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/wdc-beuth:din21:406370783",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-11-01T12:00:00.000Z",
+      "auszug": "Norm, Entwässerungsanlagen für Gebäude und Grundstücke - Teil 100: Bestimmungen in Verbindung mit DIN EN 752 und DIN EN 12056",
+      "zusammenfassung": null,
+      "erfasst": "2026-11-27T23:08:13.401Z"
     },
     {
       "id": "4fcdc9dc6e636e2d",
@@ -1024,6 +1035,17 @@
       "auszug": "Die DWA fordert zum Extremwetterkongress in Hamburg, Klimaanpassung als Gemeinschaftsaufgabe im Grundgesetz zu verankern, Städte konsequent nach dem Schwammstadt-Prinzip umzubauen und den Landschaftswasserhaushalt zu stärken.",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "40e3bad9d88b8531",
+      "titel": "Wer Deutschlands Resilienz stärken will, muss in natürliche Infrastruktur investieren",
+      "link": "https://de.dwa.de/de/presseinformationen-volltext/wer-deutschlands-resilienz-staerken-will-muss-in-natuerliche-Infrastruktur-investieren.html",
+      "quelle": "DWA Presseinformationen",
+      "ebene": 1,
+      "datum": "2026-09-17T09:00:00.000Z",
+      "auszug": "Wasserstraßen brauchen Wasser, ohne ausreichend Wasser in den Flüssen, keine Schifffahrt, kein Wassertransport.",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-10T20:23:46.417Z"
     },
     {
       "id": "e0ea7b4c7ea51fdf",
