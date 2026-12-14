@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-13T19:35:58.733Z",
+  "stand": "2026-12-14T21:47:26.026Z",
   "ebenen": {
     "1": "DWA-Regelwerk",
     "2": "DIN-Normen",
@@ -7,7 +7,7 @@
     "4": "Bundesrecht",
     "5": "Landesrecht Niedersachsen"
   },
-  "anzahl": 85,
+  "anzahl": 89,
   "zusammenfassung": {
     "aktiv": false
   },
@@ -23,7 +23,7 @@
       "relevant": 10,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "DWA Presseinformationen",
@@ -33,10 +33,10 @@
       "aktiv": true,
       "ok": true,
       "gefunden": 12,
-      "relevant": 6,
-      "neu": 0,
+      "relevant": 5,
+      "neu": 1,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "DIN Normenausschuss Wasserwesen (NAW)",
@@ -49,7 +49,7 @@
       "relevant": 45,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "EUR-Lex: Rechtsakte Amtsblatt L",
@@ -62,7 +62,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "EU-Kommission GD Umwelt",
@@ -72,10 +72,10 @@
       "aktiv": true,
       "ok": true,
       "gefunden": 30,
-      "relevant": 1,
-      "neu": 0,
+      "relevant": 2,
+      "neu": 1,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "Bundesgesetzblatt Teil I",
@@ -88,7 +88,7 @@
       "relevant": 6,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "Gesetze im Internet – Aktualitätendienst",
@@ -101,7 +101,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40001 milliseconds",
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
@@ -111,10 +111,10 @@
       "aktiv": true,
       "ok": true,
       "gefunden": 20,
-      "relevant": 0,
-      "neu": 0,
+      "relevant": 1,
+      "neu": 1,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "Umweltbundesamt Pressemitteilungen",
@@ -127,7 +127,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "Bundesrat Drucksachen",
@@ -140,7 +140,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "Bundestag – heute im bundestag (hib)",
@@ -153,7 +153,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "Bundestag – Ausschuss Umwelt",
@@ -166,7 +166,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z",
+      "abgerufen": "2026-12-14T21:47:26.026Z",
       "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
     },
     {
@@ -177,10 +177,10 @@
       "aktiv": true,
       "ok": true,
       "gefunden": 15,
-      "relevant": 0,
-      "neu": 0,
+      "relevant": 1,
+      "neu": 1,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "NLWKN",
@@ -193,7 +193,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z"
+      "abgerufen": "2026-12-14T21:47:26.026Z"
     },
     {
       "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
@@ -206,11 +206,44 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-13T19:35:58.733Z",
+      "abgerufen": "2026-12-14T21:47:26.026Z",
       "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."
     }
   ],
   "meldungen": [
+    {
+      "id": "2d495b0ffc60b4f9",
+      "titel": "Bundesumweltministerium plant umfassende Öffentlichkeitsbeteiligung zur EU-PFAS-Regulierung",
+      "link": "https://www.bundesumweltministerium.de/pressemitteilung/bundesumweltministerium-plant-umfassende-oeffentlichkeitsbeteiligung-zur-eu-pfas-regulierung",
+      "quelle": "BMUKN (Bundesumweltministerium)",
+      "ebene": 4,
+      "datum": "2026-12-14T14:22:00.000Z",
+      "auszug": "Die EU-Chemikalienagentur hat ihre fachliche Stellungnahme zu PFAS veröffentlicht. Auf dieser Grundlage erarbeitet die EU-Kommission nun einen Regulierungsvorschlag, zu dem das BMUKN eine breite nationale Beteiligung plant.",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-14T21:47:26.026Z"
+    },
+    {
+      "id": "266ea12a028c297f",
+      "titel": "Großer Erfolg für eine saubere Weser: Versalzung der Weser mit Produktionsabwässern wird beendet",
+      "link": "https://www.umwelt.niedersachsen.de/startseite/aktuelles/pressemitteilungen/grosser-erfolg-fur-eine-saubere-weser-versalzung-der-weser-mit-produktionsabwassern-wird-beendet-256071.html",
+      "quelle": "Umweltministerium Niedersachsen",
+      "ebene": 5,
+      "datum": "2026-12-14T09:00:02.000Z",
+      "auszug": "Einigung auf Stufenkonzept zur schrittweisen Salzreduzierung / Länder fordern schnel-leren Umbau von Wehren und Reform der Düngeverordnung",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-14T21:47:26.026Z"
+    },
+    {
+      "id": "6dc28dd6df91806f",
+      "titel": "Künstliche Intelligenz in der Wasserwirtschaft: Was funktioniert bereits heute?",
+      "link": "https://de.dwa.de/de/presseinformationen-volltext/kuenstliche-intelligenz-in-der-wasserwirtschaft-was-funktioniert-bereits-heute.html",
+      "quelle": "DWA Presseinformationen",
+      "ebene": 1,
+      "datum": "2026-12-14T09:00:00.000Z",
+      "auszug": "Wie kann künstliche Intelligenz den Betrieb von Kläranlagen und Kanalnetzen verbessern? Wo erleichtert sie die Planung und Überwachung wasserwirtschaftlicher Anlagen? Und welche rechtlichen und technischen Grenzen sind zu beachten?",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-14T21:47:26.026Z"
+    },
     {
       "id": "6da7d269fc91fff4",
       "titel": "Arbeitsschutz in der Abwasserwirtschaft: DWA bündelt Schulungen in neuer Kursreihe",
@@ -221,6 +254,17 @@
       "auszug": "Beschäftigte in der Abwasserwirtschaft sind vielfältigen Gefährdungen ausgesetzt. Wirksamer Arbeits- und Gesundheitsschutz erfordert fachliches Wissen, klare Verantwortlichkeiten und einen sicheren Umgang mit betrieblichen Risiken.",
       "zusammenfassung": null,
       "erfasst": "2026-12-10T20:23:46.417Z"
+    },
+    {
+      "id": "5c3c6eca868fd1d5",
+      "titel": "Research finds opportunities for Europe-wide restoration of freshwater ecosystems",
+      "link": "https://environment.ec.europa.eu/news/research-finds-opportunities-europe-wide-restoration-freshwater-ecosystems-2026-12-10_en",
+      "quelle": "EU-Kommission GD Umwelt",
+      "ebene": 3,
+      "datum": "2026-12-09T23:00:00.000Z",
+      "auszug": "A study models how the EU’s Habitat and Water Framework Directives align to support the coordinated restoration of EU freshwater habitats. It finds high potential for such restoration across Europe – but actions will differ with geographical context.",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-14T21:47:26.026Z"
     },
     {
       "id": "b3ceb2def4a1443d",
