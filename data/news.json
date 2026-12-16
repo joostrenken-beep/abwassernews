@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-16T00:49:13.686Z",
+  "stand": "2026-12-16T15:41:41.586Z",
   "ebenen": {
     "1": "DWA-Regelwerk",
     "2": "DIN-Normen",
@@ -7,7 +7,7 @@
     "4": "Bundesrecht",
     "5": "Landesrecht Niedersachsen"
   },
-  "anzahl": 90,
+  "anzahl": 93,
   "zusammenfassung": {
     "aktiv": false
   },
@@ -23,7 +23,7 @@
       "relevant": 10,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "DWA Presseinformationen",
@@ -34,9 +34,9 @@
       "ok": true,
       "gefunden": 12,
       "relevant": 5,
-      "neu": 0,
+      "neu": 1,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "DIN Normenausschuss Wasserwesen (NAW)",
@@ -49,7 +49,7 @@
       "relevant": 45,
       "neu": 1,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "EUR-Lex: Rechtsakte Amtsblatt L",
@@ -62,7 +62,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "EU-Kommission GD Umwelt",
@@ -72,10 +72,10 @@
       "aktiv": true,
       "ok": true,
       "gefunden": 30,
-      "relevant": 2,
+      "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "Bundesgesetzblatt Teil I",
@@ -88,7 +88,7 @@
       "relevant": 6,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "Gesetze im Internet – Aktualitätendienst",
@@ -100,8 +100,8 @@
       "gefunden": 0,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40000 milliseconds",
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40001 milliseconds",
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
@@ -111,10 +111,10 @@
       "aktiv": true,
       "ok": true,
       "gefunden": 20,
-      "relevant": 1,
-      "neu": 0,
+      "relevant": 2,
+      "neu": 1,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "Umweltbundesamt Pressemitteilungen",
@@ -127,7 +127,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "Bundesrat Drucksachen",
@@ -135,12 +135,12 @@
       "url": "https://www.bundesrat.de/SiteGlobals/Functions/RSSFeed/RSSGenerator_PBPrintout.xml",
       "typ": "rss",
       "aktiv": true,
-      "ok": false,
-      "gefunden": 0,
+      "ok": true,
+      "gefunden": 150,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40001 milliseconds",
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "fehler": null,
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "Bundestag – heute im bundestag (hib)",
@@ -153,7 +153,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "Bundestag – Ausschuss Umwelt",
@@ -166,7 +166,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z",
+      "abgerufen": "2026-12-16T15:41:41.586Z",
       "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
     },
     {
@@ -180,7 +180,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "NLWKN",
@@ -193,7 +193,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z"
+      "abgerufen": "2026-12-16T15:41:41.586Z"
     },
     {
       "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
@@ -206,11 +206,33 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-16T00:49:13.686Z",
+      "abgerufen": "2026-12-16T15:41:41.586Z",
       "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."
     }
   ],
   "meldungen": [
+    {
+      "id": "526c6e442d02acb9",
+      "titel": "DIN 4048-2",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:408786348",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-16T15:41:41.586Z",
+      "auszug": "Norm-Entwurf, Wasserbau - Begriffe - Teil 2: Wasserkraftanlagen",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-16T15:41:41.586Z"
+    },
+    {
+      "id": "2302143d40335212",
+      "titel": "Weniger Klärschlamm – mehr Monoverbrennung für die Phosphorrückgewinnung 2025",
+      "link": "https://www.bundesumweltministerium.de/pressemitteilung/weniger-klaerschlamm-mehr-monoverbrennung-fuer-die-phosphorrueckgewinnung-2025",
+      "quelle": "BMUKN (Bundesumweltministerium)",
+      "ebene": 4,
+      "datum": "2026-12-16T12:53:00.000Z",
+      "auszug": "2025 wurde mehr Klärschlamm verbrannt, während das Gesamtaufkommen leicht sank. Die Monoverbrennung nahm zu – wichtig für die Phosphorrückgewinnung und den Schutz der Böden.",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-16T15:41:41.586Z"
+    },
     {
       "id": "83e9e35679454386",
       "titel": "DIN EN ISO 14669",
@@ -1013,6 +1035,17 @@
       "auszug": "The newly announced initiative will bring together investors and solution providers to support financing for water-related projects.",
       "zusammenfassung": null,
       "erfasst": "2026-11-27T23:08:13.401Z"
+    },
+    {
+      "id": "3176ba1e7c6aac6f",
+      "titel": "DWA-Hub erhält KI-gestützten Wissensassistenten: Verlässliche Antworten aus qualitätsgesicherten Fachinformationen",
+      "link": "https://de.dwa.de/de/presseinformationen-volltext/dwa-hub-erhaelt-ki-gestuetzten-wissensassistenten-verlaessliche-antworten-aus-qualitaetsgesicherten-fachinformationen.html",
+      "quelle": "DWA Presseinformationen",
+      "ebene": 1,
+      "datum": "2026-10-06T07:00:00.000Z",
+      "auszug": "Die DWA hat ihr Informations- und Kommunikationsportal DWA-Hub um einen KI-gestützten Wissensassistenten erweitert.",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-16T15:41:41.586Z"
     },
     {
       "id": "9e7cc53f8d31fc88",
