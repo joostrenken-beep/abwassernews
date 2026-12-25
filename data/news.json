@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-24T11:59:29.685Z",
+  "stand": "2026-12-25T11:51:55.803Z",
   "ebenen": {
     "1": "DWA-Regelwerk",
     "2": "DIN-Normen",
@@ -23,7 +23,7 @@
       "relevant": 10,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "DWA Presseinformationen",
@@ -36,7 +36,7 @@
       "relevant": 5,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "DIN Normenausschuss Wasserwesen (NAW)",
@@ -49,7 +49,7 @@
       "relevant": 45,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "EUR-Lex: Rechtsakte Amtsblatt L",
@@ -57,12 +57,12 @@
       "url": "https://eur-lex.europa.eu/DE/display-feed.rss?rssId=165",
       "typ": "rss",
       "aktiv": true,
-      "ok": false,
-      "gefunden": 0,
+      "ok": true,
+      "gefunden": 100,
       "relevant": 0,
       "neu": 0,
-      "fehler": "Keine Einträge erkannt – hat sich der Seitenaufbau geändert?",
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "fehler": null,
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "EU-Kommission GD Umwelt",
@@ -75,7 +75,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "Bundesgesetzblatt Teil I",
@@ -88,7 +88,7 @@
       "relevant": 6,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "Gesetze im Internet – Aktualitätendienst",
@@ -96,12 +96,12 @@
       "url": "https://www.gesetze-im-internet.de/aktuDienst-rss-feed.xml",
       "typ": "rss",
       "aktiv": true,
-      "ok": false,
-      "gefunden": 0,
+      "ok": true,
+      "gefunden": 294,
       "relevant": 0,
       "neu": 0,
-      "fehler": "fetch: UND_ERR_CONNECT_TIMEOUT; curl: curl: (28) Connection timed out after 40001 milliseconds",
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "fehler": null,
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "BMUKN (Bundesumweltministerium)",
@@ -114,7 +114,7 @@
       "relevant": 2,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "Umweltbundesamt Pressemitteilungen",
@@ -127,7 +127,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "Bundesrat Drucksachen",
@@ -140,7 +140,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "Bundestag – heute im bundestag (hib)",
@@ -151,9 +151,9 @@
       "ok": true,
       "gefunden": 15,
       "relevant": 1,
-      "neu": 1,
+      "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "Bundestag – Ausschuss Umwelt",
@@ -166,7 +166,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z",
+      "abgerufen": "2026-12-25T11:51:55.803Z",
       "hinweis": "Deaktiviert: überwiegend Mediathek-Videos ohne Datum."
     },
     {
@@ -180,7 +180,7 @@
       "relevant": 1,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "NLWKN",
@@ -193,7 +193,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z"
+      "abgerufen": "2026-12-25T11:51:55.803Z"
     },
     {
       "name": "VORIS – Niedersächsisches Vorschrifteninformationssystem",
@@ -206,7 +206,7 @@
       "relevant": 0,
       "neu": 0,
       "fehler": null,
-      "abgerufen": "2026-12-24T11:59:29.685Z",
+      "abgerufen": "2026-12-25T11:51:55.803Z",
       "hinweis": "Deaktiviert: kein RSS-Feed, Inhalte werden dynamisch geladen – kein einfacher Parser möglich."
     }
   ],
@@ -232,6 +232,17 @@
       "auszug": "Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit/KleineAnfrage Nach Wasserverfügbarkeit, Wassernutzungskonkurrenzen und die Sicherung landwirtschaftlicher Wasserrechte erkundigt sich die AfD-Fraktion in einer Kleinen Anfrage.",
       "zusammenfassung": null,
       "erfasst": "2026-12-23T11:54:21.732Z"
+    },
+    {
+      "id": "5b6c5e7ef97ab1fd",
+      "titel": "DIN EN ISO 15705",
+      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:408681471",
+      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
+      "ebene": 2,
+      "datum": "2026-12-22T12:14:29.296Z",
+      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Bestimmung des chemischen Sauerstoffbedarfs (ST-CSB) - Küvettentest (ISO 15705:2002); Deutsche und Englische Fassung prEN ISO 15705:2026",
+      "zusammenfassung": null,
+      "erfasst": "2026-12-22T12:14:29.296Z"
     },
     {
       "id": "1e60b5ab6ebbeb99",
@@ -263,17 +274,6 @@
       "ebene": 2,
       "datum": "2026-12-22T12:14:29.296Z",
       "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Bestimmung von gelöstem Bromat - Verfahren mittels Ionenchromatographie (ISO/DIS 15061:2027); Deutsche und Englische Fassung prEN ISO 15061:2027",
-      "zusammenfassung": null,
-      "erfasst": "2026-12-22T12:14:29.296Z"
-    },
-    {
-      "id": "5b6c5e7ef97ab1fd",
-      "titel": "DIN EN ISO 15705",
-      "link": "https://www.din.de/de/mitwirken/normenausschuesse/naw/entwuerfe/wdc-beuth:din21:408681471",
-      "quelle": "DIN Normenausschuss Wasserwesen (NAW)",
-      "ebene": 2,
-      "datum": "2026-12-22T12:14:29.296Z",
-      "auszug": "Norm-Entwurf, Wasserbeschaffenheit - Bestimmung des chemischen Sauerstoffbedarfs (ST-CSB) - Küvettentest (ISO 15705:2002); Deutsche und Englische Fassung prEN ISO 15705:2026",
       "zusammenfassung": null,
       "erfasst": "2026-12-22T12:14:29.296Z"
     },
